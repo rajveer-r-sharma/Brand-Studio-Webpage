@@ -2,7 +2,7 @@
 
 Personal UX/UI portfolio plan for Rajveer Sharma. Prepared December 6, 2026.
 
-**Status:** Draft for learner and classmate review. Target role, record location and layout A are confirmed. Implementation tool, documentary response, résumé, LinkedIn URL, portfolio repository and peer feedback remain pending. This is the Plan checkpoint; portfolio implementation has not started.
+**Status:** Draft for learner and classmate review. Target role, record location, layout A and Next.js are confirmed. Documentary response, résumé, LinkedIn URL, portfolio repository and peer feedback remain pending. This is the Plan checkpoint; portfolio implementation has not started.
 
 ## Project record and evidence
 
@@ -70,11 +70,11 @@ The existing project record can stay in Markdown. Compare tools for the later po
 | Next.js with a static export  | React components can repeat project cards and evidence sections. Static output can be served by GitHub Pages. | Requires Node/build setup and attention to repository base paths; server-dependent features do not belong in a static export. |
 | SvelteKit with adapter-static | Components and prerendered pages can also produce a static portfolio.                                         | Introduces Svelte syntax alongside the course's React learning.                                                               |
 
-**Recommendation for review:** Next.js static export, because it lets the portfolio demonstrate the component idea from the React assignment. Use ordinary links and CSS for the first version. No additional component or form library is needed for the planned scope.
+**Chosen tool:** Next.js static export. Rajveer approved this recommendation. The proposed rationale is that reusable project sections connect the portfolio to the React component idea from the assignment. Use ordinary links and CSS for the first version. No additional component or form library is needed for the planned scope.
 
 **Claim checked against official documentation, December 6, 2026:** Next.js supports static export through `output: 'export'`; the generated files can be hosted by a static host. SvelteKit provides `adapter-static` for static generation. Before deployment, verify repository base-path handling and open every route directly after reload.
 
-Sources: [Next.js static exports](https://nextjs.org/docs/app/guides/static-exports), [SvelteKit static generation](https://svelte.dev/docs/kit/adapter-static). Framework choice remains pending learner approval.
+Sources: [Next.js static exports](https://nextjs.org/docs/app/guides/static-exports), [SvelteKit static generation](https://svelte.dev/docs/kit/adapter-static). Framework choice is approved.
 
 ## Five user stories and checks
 
@@ -161,7 +161,7 @@ The assignment asks the team/student to contact Professor Williams while waiting
 
 ## Before submission
 
-- Confirm the framework; layout A is chosen.
+- Layout A and Next.js are chosen; review the remaining content before implementation.
 - Supply the career-research reference, actual LinkedIn URL, public résumé and portfolio repository link.
 - Watch the documentary and replace the suggested example with a personal explanation.
 - Obtain classmate feedback, revise the plan and record the retry.
