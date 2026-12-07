@@ -110,13 +110,19 @@ These are planned acceptance checks, not completed tests.
 
 ## React documentary and one site example
 
-Watch the [assigned documentary](https://www.youtube.com/watch?v=8pDqJVdNa44). Viewing and Rajveer's own takeaway remain pending; the video could not be retrieved through the research tool. No statement here claims Rajveer watched it.
+**Source checked December 6, 2026:** captions exported directly from the [assigned React documentary](https://www.youtube.com/watch?v=8pDqJVdNa44). Codex reviewed the relevant transcript passages, not the full audiovisual film. Rajveer's viewing and personal explanation remain pending.
 
-**Suggested example to revise after watching:** a ProjectCard component could present both Class Staple and tutoring research using the same heading, contribution and evidence-link structure, with different project information. If a later version adds a “Design / All” filter, the selected filter would be state because it changes which cards are shown. The first version only needs the two visible cards.
+**Documentary connection:** at [9:06–9:43](https://www.youtube.com/watch?v=8pDqJVdNa44&t=546s), the speakers describe expressing the interface again when information changes while minimizing actual updates. At [11:03–11:26](https://www.youtube.com/watch?v=8pDqJVdNa44&t=663s), they explain how manually coordinating screen updates created complexity and bugs.
 
-The example is grounded in [React's explanation of state](https://react.dev/learn/state-a-components-memory). It is a planning suggestion, not Rajveer's documentary reflection.
+**Draft explanation for Rajveer to review and revise:** React helps keep what a visitor sees matched to the current information. On the T-shirt site, the selected size and the items in the demo bag are changing information, or state. In a React version, choosing M would update the selected-size state. Pressing Add to demo bag would first check that a size is selected, then update the bag state so the item list and count show the new bag. React would handle updating the screen from that information. The size check is still a rule the developer must write; React does not automatically prevent invalid items.
 
-**Learner response:** add one idea in Rajveer's own words, how it applies to this site, and a scene or timestamp from the documentary if useful.
+The current T-shirt site uses plain JavaScript, not React. Its [shop code](../public/shop.js) reads the selected size, validates it and updates the bag display manually. This example explains how the same behavior could be represented in React; it does not propose rebuilding the storefront.
+
+**Portfolio connection:** in the planned Next.js portfolio, a reusable ProjectCard component could show the title, contribution and evidence links for either project. Different project information would be passed into the same component. A later project filter could use state, but the first version only needs both cards visible.
+
+**Technical check:** [React's official state guide](https://react.dev/learn/state-a-components-memory) explains that state remembers information between renders and updating it triggers a new render. This supports the explanation above. No new code or browser test was needed for this documentation change.
+
+**Learner response still needed:** watch the documentary, review the draft and explain the idea in your own words before treating this requirement as complete.
 
 ## Keyboard, phone and privacy plan
 
@@ -163,7 +169,7 @@ The assignment asks the team/student to contact Professor Williams while waiting
 
 - Layout A and Next.js are chosen; review the remaining content before implementation.
 - Supply the career-research reference, actual LinkedIn URL, public résumé and portfolio repository link.
-- Watch the documentary and replace the suggested example with a personal explanation.
+- Watch the documentary and revise the transcript-based draft into a personal explanation.
 - Obtain classmate feedback, revise the plan and record the retry.
 - Check all URLs and publish the reviewed Plan in this existing record.
 - Submit one direct link to Plan. Keep the private career reflection in Canvas.
