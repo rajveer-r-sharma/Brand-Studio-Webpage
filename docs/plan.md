@@ -2,7 +2,7 @@
 
 Personal UX/UI portfolio plan for Rajveer Sharma. Prepared December 6, 2026.
 
-**Status:** Draft for learner and classmate review. Target role and record location are confirmed. Layout, implementation tool, documentary response, résumé, LinkedIn URL, portfolio repository and peer feedback remain pending. This is the Plan checkpoint; portfolio implementation has not started.
+**Status:** Draft for learner and classmate review. Target role, record location and layout A are confirmed. Implementation tool, documentary response, résumé, LinkedIn URL, portfolio repository and peer feedback remain pending. This is the Plan checkpoint; portfolio implementation has not started.
 
 ## Project record and evidence
 
@@ -59,7 +59,7 @@ Text wireframes:
 
 **Recommendation for review:** A. Use warm white, dark navy, a readable sans-serif, a clear heading hierarchy and generous spacing. Let screenshots illustrate specific decisions. A short contribution statement beside each project makes the intended UX/UI evidence easier to find.
 
-**Final choice:** pending Rajveer's review and reason. The first build will include the overview and both case studies. Save project filtering and animation for later.
+**Final choice:** A — case studies first. Rajveer chose it because it immediately addresses the issue and feels more urgent than B. Lead each story with its user problem, then show the contribution and evidence so the reader can quickly understand the purpose. The first build will include the overview and both case studies. Save project filtering and animation for later.
 
 ## Compare implementation tools
 
@@ -161,7 +161,7 @@ The assignment asks the team/student to contact Professor Williams while waiting
 
 ## Before submission
 
-- Confirm layout and framework one decision at a time.
+- Confirm the framework; layout A is chosen.
 - Supply the career-research reference, actual LinkedIn URL, public résumé and portfolio repository link.
 - Watch the documentary and replace the suggested example with a personal explanation.
 - Obtain classmate feedback, revise the plan and record the retry.
