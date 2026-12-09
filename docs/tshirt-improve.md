@@ -1,6 +1,6 @@
 # Improve — T-shirt
 
-Updated December 9, 2026. Implementation on a review branch; publication and reviewer retry pending.
+Updated December 9, 2026. The improvement is published through PR #12. Jishnu’s successful retry was reported in this chat; I reviewed and approved the summary below before publication.
 
 ## Version and feedback
 
@@ -25,8 +25,18 @@ This is a confirmation clarity improvement, not a claim that real duplicate paym
 
 The browser checks cover both versions: review alone creates no order or success message; confirmation matches the saved reference and total; the history link receives keyboard focus at its destination; starting another order resets the form without adding an extra saved order; reload retains the original reference/total; blocked storage never claims success. Narrow-layout and automated accessibility checks include the successful confirmation state. Local formatting/lint and all 13 rule/server tests passed. Local automated browser checks could not start because Chromium launch was denied by the environment. The [full GitHub checks passed for implementation commit 658da6f](https://github.com/rajveer-r-sharma/Brand-Studio-Webpage/actions/runs/48414170353), including the extended checkout tests. The assistant also inspected B’s confirmation in the available browser, followed its history link and verified the same reference and $56 total after reload. A’s confirmation was readable at 375px, and starting another order reset the form and focused Size. These are assistant checks, not Jishnu’s retry.
 
-## Same-reviewer retry — pending
+## Same-reviewer retry — reported December 9, 2026
 
-After publication, ask Jishnu to repeat the purchase without coaching. Ask afterward how he knew the order was saved, whether any hesitation remained, and whether reload showed the same reference and total. Record his actual response and any remaining issue here and in #11 before closing it. Both versions remain available, with A as the chosen version.
+I reviewed and approved this summary before publication. I relayed this feedback from Jishnu Mukherjee (@JishnuMukh); the assistant did not observe the session.
 
-The retry has not happened. Whether Jishnu explained the offer and whether we swapped reviewer roles have not yet been recorded. The original comparison does not establish those details. Improve is not complete until the required review and retry evidence is present. No Canvas submission is claimed for this checkpoint.
+- Jishnu retried both versions without coaching after the improvement was published.
+- He said the clearer saved-order message and the option to view the saved order in history made it clear that the order was saved.
+- He pointed to the message: “You're finished. Nothing was charged. Your order is saved in this browser. Reload and find the same reference and total in Order history.”
+- He reported that nothing was confusing.
+- After reloading both versions, the same order reference and total remained.
+
+This supports resolving the reported confirmation confusion for this reviewer. It is one person's feedback, not a measured improvement for all shoppers. Exact retry order values and elapsed time were not supplied. Version A remains my choice; both versions remain available.
+
+## Remaining assignment details
+
+Whether Jishnu explained the offer and whether we swapped reviewer roles have not yet been recorded. The purchase comparison and retry do not establish those details. Confirm them before treating the entire Improve assignment as complete. Publish the approved retry summary and link it in issue #11 before closing that issue. No Canvas submission is claimed for this checkpoint.
