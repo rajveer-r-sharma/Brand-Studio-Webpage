@@ -24,7 +24,7 @@ Clone the repository, check out feature/tshirt-checkout-ab, use Node 22.16+ or 2
 - Both versions: blocked storage shows failure, not a saved-order confirmation.
 - Rule tests reject invalid quantity, damaged history and tampered totals; new orders receive different references.
 
-The assistant's separate local visual preview timed out. Automated checks are not a real classmate review or full accessibility assessment. Keyboard-only checkout and rendered visual review remain to be completed.
+The assistant's separate local visual preview timed out. Automated checks are not a real classmate review or full accessibility assessment. The learner-reported checks below supplement automation; a separate independent visual review remains limited.
 
 ## Choice and contribution
 
@@ -33,3 +33,14 @@ Rajveer prefers A because all the information is visible, correction stays on th
 ## Peer comparison and Improve
 
 Pending: a real classmate completes the same size/quantity purchase in both versions, records reference/total, reloads and finds both unchanged. Record hesitation, timing if available and preferred version. Then link a meaningful fix to their issue and have the same reviewer retry. Do not close feedback before the retry. The final launch choice after peer review is pending.
+
+## Learner checks — December 9, 2026
+
+Rajveer reviewed and approved this summary before publication. These are his reported results, not a classmate review:
+
+- Both versions: ordered two medium white shirts for $56.00, reloaded, and confirmed the same order reference and total remained in Order history. Exact reference values were not collected in the chat.
+- Both versions: leaving size unselected showed a size error and did not add an order. A showed “Choose a size before continuing”; B blocked review as expected.
+- Both versions: at a narrow width, he could reach size, quantity, total, confirmation and Order history without cut-off content or sideways scrolling. Device and exact viewport were not specified.
+- Both versions: he confirmed keyboard checkout worked and focus was visible.
+
+The assistant supplied the test steps. Real classmate comparison, feedback-driven improvement and retry remain pending.
