@@ -35,7 +35,7 @@ Save only reference, creation time, size, quantity, unit price, total, optional 
 
 ## React connection
 
-The documentary captions at 9:06–9:43 discuss describing the interface when information changes. Selected size, quantity and order history are examples of changing information. In React these could be state; the current store will implement the same rules in plain JavaScript. See the [portfolio documentary section](plan.md#react-documentary-and-one-site-example) for the source and draft explanation. Rajveer's viewing and own explanation remain pending.
+The documentary captions at 9:06–9:43 discuss describing the interface when information changes. Selected size, quantity and order history are examples of changing information. In React these could be state; the current store will implement the same rules in plain JavaScript. See the [portfolio documentary section](plan.md#react-documentary-and-one-site-example) for the source and site explanation. Rajveer completed the accepted alternative on December 9 and explained that updating the total from $28 to $56 when quantity changes from one to two tells shoppers what to expect and prevents confusion. The example was supplied before his explanation. Rajveer confirmed the summary is accurate before publication.
 
 ## Measure and real review
 
