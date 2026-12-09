@@ -35,19 +35,19 @@ The chosen audience and promise come from the earlier Brand Studio work. Rajveer
 
 No fabricated reviews, scarcity, sustainability or comfort-performance claims. The $28 price, customer and order are explicitly fictional. Required size validation is not itself a persuasion principle.
 
-## Finding → proposed choice → assumption → test
+## Finding → choice → assumption → test
 
 - Finding: ASKET provides detailed fit help alongside size selection.
-- Proposed choice for learner review: place this note beside our size selector in both versions: “Demo sizes only. No garment measurements are provided; this is not a real fit recommendation.”
+- Approved choice: place this note beside our size selector in both versions: “Demo sizes only. No garment measurements are provided; this is not a real fit recommendation.”
 - Assumption: shoppers could otherwise mistake demo size labels for reliable fit information.
 - Test: ask a classmate whether the page promises a particular fit, and what information they would need for a real purchase. Check that they understand the demo boundary without coaching.
-- Decision status: proposed, not implemented or learner-approved yet. This is a follow-up source-to-design link, not a retrospective claim about the original build.
+- Decision status: approved by Rajveer and implemented in both checkout versions on this branch. The note is linked to the size control with aria-describedby. This is a follow-up source-to-design link, not a retrospective claim about the original build.
 
 ## Source and suggestion check
 
 The three original pages were opened, not just search snippets. Older search snippets contained differing promotions/shipping wording, so those details were excluded. Retailer copy and reviews do not establish our shirt's quality, actual customer demand or a conversion improvement. The sources support the presence of everyday-use messaging, styling help and size information only. No audio is included, so no audio transcript is needed.
 
-Codex located and compared sources and drafted this record. Rajveer supplied the audience, visual preference, purchase-layout reasoning and the approved personal checkout checks documented in Build A/B. His own checks of these clothing sources and explanation of the proposed new decision remain pending.
+Codex located and compared sources and drafted this record. Rajveer supplied the audience, visual preference, purchase-layout reasoning and the approved personal checkout checks documented in Build A/B. His own checks of these clothing sources remain pending. Expected benefit of the approved note: help shoppers distinguish demo labels from real measurements or a calculated fit recommendation. Placement beside the selector may help people notice it; actual reading and comprehension have not been measured.
 
 ## Peer review and submission gaps
 
@@ -55,4 +55,4 @@ Have a real classmate open an original source, explain the chosen audience back,
 
 The assignment also requires 3–5 useful issues per classmate, per project for the T-shirt and portfolio research round. This remains outstanding; generic self-created tracking issues do not satisfy it. Obtain the classmate's relevant project links and review actual evidence before opening issues. If waiting on a reviewer, contact Professor Williams as required; no contact is claimed.
 
-Before submission: review this draft, decide on the proposed size clarification, publish the research site, add the real peer issue(s), and submit the direct Research link with a note on remaining gaps.
+Before submission: review this draft, publish the research site, add the real peer issue(s), and submit the direct Research link with a note on remaining gaps.
