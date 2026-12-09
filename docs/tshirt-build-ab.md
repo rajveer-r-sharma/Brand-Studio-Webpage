@@ -28,11 +28,11 @@ The assistant's separate local visual preview timed out. Automated checks are no
 
 ## Choice and contribution
 
-Rajveer prefers A because all the information is visible, correction stays on the same page and there are fewer navigation steps. Faster use remains a hypothesis until measured. Codex implemented the shared order logic, layouts and tests from the approved plan. No real payment, delivery or customer data collection is included.
+**Chosen version: A.** I confirmed this choice after Jishnu’s comparison. Everything is visible on one page, corrections do not require moving between steps, and Jishnu found navigation easier with no hesitation. This supports choosing A; it does not establish a measured speed improvement. Codex implemented the shared order logic, layouts and tests from the approved plan. No real payment, delivery or customer data collection is included.
 
 ## Peer comparison and Improve
 
-Pending: a real classmate completes the same size/quantity purchase in both versions, records reference/total, reloads and finds both unchanged. Record hesitation, timing if available and preferred version. Then link a meaningful fix to their issue and have the same reviewer retry. Do not close feedback before the retry. The final launch choice after peer review is pending.
+I reported Jishnu’s comparison on December 9, 2026; see the reviewed record below. I confirmed that he completed both versions without coaching. A feedback issue, meaningful fix and same-person retry remain pending. I previously preferred A; his feedback supports my preference.
 
 ## Learner checks — December 9, 2026
 
@@ -43,4 +43,16 @@ Rajveer reviewed and approved this summary before publication. These are his rep
 - Both versions: at a narrow width, he could reach size, quantity, total, confirmation and Order history without cut-off content or sideways scrolling. Device and exact viewport were not specified.
 - Both versions: he confirmed keyboard checkout worked and focus was visible.
 
-The assistant supplied the test steps. Real classmate comparison, feedback-driven improvement and retry remain pending.
+The assistant supplied Rajveer’s personal test steps. Jishnu’s separate comparison is recorded below; the feedback-driven improvement and retry remain pending.
+
+## Jishnu’s comparison — reported December 9, 2026
+
+I reviewed and approved this summary before publication. Reviewer: Jishnu Mukherjee (@JishnuMukh). I relayed Jishnu’s response; the assistant did not observe the session. The actual test date, size, quantity, exact reference values, total and elapsed time were not supplied.
+
+- Jishnu made the same purchase in Version A and Version B.
+- Version A: he reported no hesitation and preferred it because navigation was easier.
+- Version B: he was initially unsure whether the order was saved because of the extra steps.
+- I confirmed that Jishnu reloaded both versions and found the same order reference and total afterward.
+- I confirmed that Jishnu completed both versions without anyone guiding him through the steps.
+
+This identifies uncertainty about saved-order status in B, not a reported storage failure. Proposed next step for Improve: make the saved-order confirmation easier to recognize, then ask Jishnu to repeat the task without guidance and describe how he knows it was saved. No implementation, retry or resolved feedback is claimed yet.
