@@ -1,6 +1,6 @@
 # Class Staple — IS117 Brand Studio
 
-[T-shirt Improve](docs/tshirt-improve.md) — confirmation clarity change; reviewer retry pending.
+[T-shirt Improve](docs/tshirt-improve.md) — confirmation clarity and saved-order deletion published; successful reviewer retries recorded.
 
 [T-shirt Research](https://rajveer-r-sharma.github.io/Brand-Studio-Webpage/research.html) — page prepared on this branch; publication and real peer review pending.
 
