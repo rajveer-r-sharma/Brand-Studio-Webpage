@@ -51,6 +51,12 @@ Formatting, lint and all 15 rule/server tests passed. The [full GitHub checks pa
 
 ## Reciprocal review and submission
 
+### Comparison of Jishnu’s versions
+
+I reviewed and approved this summary before publication: Version A starts with everyday situations. Version B starts with the price, sizes and a free checklist. I found B easier in both rounds because the price and sizes came first. Jishnu chose B as his final version.
+
+This comparison concerns Jishnu’s T-shirt store. My own Class Staple choice remains Version A.
+
 The [existing reciprocal-review record](https://rajveer-r-sharma.github.io/ux-portfolio/improve/) includes the review of Jishnu’s T-shirt store, his quantity and Remove one changes, and the successful retry. The earlier role-swap-pending note is superseded by that record.
 
 The offer explanation, feedback, published changes, retries and reciprocal review are recorded. No Canvas submission is claimed for this checkpoint.
