@@ -1,6 +1,6 @@
 # Plan — T-shirt
 
-December 9, 2026. Builds on the Class Staple Brand Studio decisions. Implementation and real peer comparison are pending.
+December 9, 2026. Builds on the Class Staple Brand Studio decisions. Both demo checkouts are implemented and published; real peer comparison remains pending.
 
 ## Shopper and promise
 
@@ -35,7 +35,7 @@ Save only reference, creation time, size, quantity, unit price, total, optional 
 
 ## React connection
 
-The documentary captions at 9:06–9:43 discuss describing the interface when information changes. Selected size, quantity and order history are examples of changing information. In React these could be state; the current store will implement the same rules in plain JavaScript. See the [portfolio documentary section](plan.md#react-documentary-and-one-site-example) for the source and site explanation. Rajveer completed the accepted alternative on December 9 and explained that updating the total from $28 to $56 when quantity changes from one to two tells shoppers what to expect and prevents confusion. The example was supplied before his explanation. Rajveer confirmed the summary is accurate before publication.
+The documentary captions at 9:06–9:43 discuss describing the interface when information changes. Selected size, quantity and order history are examples of changing information. In React these could be state; the current store implements the same rules in plain JavaScript. See the [portfolio documentary section](plan.md#react-documentary-and-one-site-example) for the source and site explanation. Rajveer completed the accepted alternative on December 9 and explained that updating the total from $28 to $56 when quantity changes from one to two tells shoppers what to expect and prevents confusion. The example was supplied before his explanation. Rajveer confirmed the summary is accurate before publication.
 
 ## Measure and real review
 
@@ -45,4 +45,4 @@ A real classmate must explain a story and how to test it for Plan, then try the 
 
 ## Sources, assistance and gaps
 
-The existing [SPEC](../SPEC.md) supplies the approved brand choices; competitor clothing-site research still needs its three dated original sources. Codex drafted this plan from the assignment and Rajveer's choices and will assist with implementation/checks. No customer interview, measured speed improvement or peer feedback is claimed.
+The existing [SPEC](../SPEC.md) supplies the approved brand choices; the [three dated clothing-source comparisons](tshirt-research.md) and approved personal observations are now recorded. Codex drafted this plan from the assignment and Rajveer's choices and assisted with implementation/checks. No customer interview, measured speed improvement or peer feedback is claimed.
