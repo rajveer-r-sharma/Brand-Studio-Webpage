@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Demo checkout A · All on one page | Class Staple</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="catalog.css" />
+    <link rel="stylesheet" href="checkout.css" />
+    <script type="module" src="checkout.js"></script>
+  </head>
+  <body class="catalog checkout" data-flow="single">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="mast">
+      <a href="index.html"
+        ><img
+          class="wordmark"
+          src="assets/class-staple.svg"
+          alt="Class Staple"
+          width="224"
+          height="40"
+      /></a>
+      <nav aria-label="Main navigation">
+        <a href="checkout-a.html">Version A</a
+        ><a href="checkout-b.html">Version B</a
+        ><a href="#history">Order history</a>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="checkout-intro">
+        <p class="eyebrow">A · All on one page</p>
+        <h1>Your everyday white tee.</h1>
+        <p>A white tee that goes with what you already wear to class.</p>
+        <p class="demo-notice">
+          <strong>Classroom demo only.</strong> $28 fictional price. Nothing is
+          shipped or charged. Use the preset fake customer, Demo Student. Orders
+          stay in this browser and can disappear if browser data is cleared.
+        </p>
+      </section>
+      <noscript
+        ><p>
+          JavaScript is needed to calculate and save demo orders. No order can
+          be placed while it is disabled.
+        </p></noscript
+      >
+      <div class="checkout-grid">
+        <aside class="product-preview" aria-label="Product and styling">
+          <img
+            src="assets/white-shirt.svg"
+            alt="Plain white crewneck T-shirt"
+          />
+          <h2>One tee. Your outfit.</h2>
+          <p>
+            Try navy trousers with an open overshirt, or pair the tee with black
+            pants.
+          </p>
+          <p>$28.00 USD each · fictional demo price</p>
+        </aside>
+        <form id="checkout-form" novalidate>
+          <p id="checkout-error" role="alert" tabindex="-1" hidden></p>
+          <section id="choices">
+            <h2>Choose your tee</h2>
+            <label for="size">Size</label
+            ><select id="size" name="size">
+              <option value="">Choose a size</option>
+              <option>S</option>
+              <option>M</option>
+              <option>L</option>
+              <option>XL</option></select
+            ><label for="quantity">Quantity (1–10)</label
+            ><input
+              id="quantity"
+              name="quantity"
+              type="number"
+              min="1"
+              max="10"
+              step="1"
+              value="1"
+              inputmode="numeric"
+            /><label for="pairing">Trouser styling reminder (optional)</label
+            ><select id="pairing" name="pairing">
+              <option value="">No styling reminder</option>
+              <option>Navy</option>
+              <option>Black</option>
+            </select>
+            <p id="pairing-preview" hidden></p>
+          </section>
+          <button id="review-order" type="button" hidden>Review order</button>
+          <section id="review">
+            <h2 id="review-heading" tabindex="-1">Review your demo order</h2>
+            <p id="order-summary"></p>
+            <p>Fake customer: <strong>Demo Student</strong></p>
+            <p>Demo shipping: $0.00 · Demo tax: $0.00</p>
+            <p class="total" aria-live="polite">
+              Total: <strong id="order-total">$28.00</strong>
+            </p>
+            <button id="edit-order" type="button" hidden>Edit choices</button
+            ><button id="confirm-order" type="submit">Place demo order</button>
+          </section>
+          <p id="order-status" role="status" tabindex="-1"></p>
+          <button id="new-order" type="button" hidden>
+            Start another demo order
+          </button>
+        </form>
+      </div>
+      <section id="history" class="order-history">
+        <h2>Order history</h2>
+        <p>
+          Both versions share this history in the same browser. Copy your
+          reference and total, reload, and compare them here.
+        </p>
+        <p id="history-error" role="alert"></p>
+        <p id="empty-history">No saved demo orders yet.</p>
+        <ol id="order-list"></ol>
+      </section>
+    </main>
+    <footer>
+      <p>
+        Class Staple · Student project ·
+        <a href="index.html">Original storefront</a> ·
+        <a href="styleguide.html">Style guide</a>
+      </p>
+    </footer>
+  </body>
+</html>
