@@ -53,7 +53,7 @@ No fabricated reviews, scarcity, sustainability or comfort-performance claims. T
 - Approved choice: place this note beside our size selector in both versions: “Demo sizes only. No garment measurements are provided; this is not a real fit recommendation.”
 - Assumption: shoppers could otherwise mistake demo size labels for reliable fit information.
 - Test: ask a classmate whether the page promises a particular fit, and what information they would need for a real purchase. Check that they understand the demo boundary without coaching.
-- Decision status: approved by Rajveer and implemented in both checkout versions on this branch. The note is linked to the size control with aria-describedby. This is a follow-up source-to-design link, not a retrospective claim about the original build.
+- Decision status: approved by Rajveer and published in both checkout versions after [PR #7](https://github.com/rajveer-r-sharma/Brand-Studio-Webpage/pull/7) merged. The note is linked to the size control with aria-describedby. This is a follow-up source-to-design link, not a retrospective claim about the original build.
 
 ## Source and suggestion check
 

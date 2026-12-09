@@ -18,6 +18,6 @@ The local production build passed; 137 internal page/asset references resolved t
 
 Use identical tasks in both layouts: identify role/projects; find Rajveer's contribution; open résumé, profiles and code; use keyboard navigation; check a 375px viewport. Proposed limits: 15 seconds for role/projects and 45 seconds for group contribution/evidence. Real classmate results and timing remain pending.
 
-LinkedIn has not been created. Résumé is a project-only draft, with browser printing available; no separate PDF yet. Career-posting connection, peer feedback, post-review choice and Improve remain pending. Career reflection stays private in Canvas.
+LinkedIn has not been created. Résumé is a project-only draft, with browser printing available; no separate PDF yet. The [career-posting connection](https://rajveer-r-sharma.github.io/ux-portfolio/research/) is published. Rajveer reviewed and confirmed the résumé contribution descriptions on December 9. He reported successful keyboard/focus and narrow-layout checks in both layouts. Real peer feedback, post-review choice and Improve remain pending. Career reflection stays private in Canvas.
 
 Ask a classmate to do the tasks without coaching, record where they hesitate, revise based on that evidence and request a retry before closing their issue. Contact Professor Williams if waiting on a reviewer, as the assignment requires. No contact is claimed.

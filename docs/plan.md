@@ -2,7 +2,7 @@
 
 Personal UX/UI portfolio plan for Rajveer Sharma. Prepared December 6, 2026.
 
-**Status:** Draft for learner and classmate review. Target role, record location, layout A and Next.js are confirmed. Documentary response, résumé, LinkedIn URL, portfolio repository and peer feedback remain pending. This is the Plan checkpoint; portfolio implementation has not started.
+**Status updated December 9, 2026:** Both portfolio layouts are published. Target role, layout A and Next.js are confirmed; the documentary explanation and résumé contribution descriptions are reviewed. Career research is published. LinkedIn, classmate feedback and the resulting revision remain pending. A is the personal preference; the peer comparison is not complete.
 
 ## Project record and evidence
 
@@ -15,10 +15,10 @@ This personal plan lives in the existing Brand-Studio-Webpage project record. Th
 | T-shirt check evidence                       | [Passing full workflow](https://github.com/rajveer-r-sharma/Brand-Studio-Webpage/actions/runs/43898193908)                                                                   |
 | Group repository and research                | [IS117-group-business](https://github.com/JishnuMukh/IS117-group-business), [research record](https://github.com/JishnuMukh/IS117-group-business/blob/main/docs/research.md) |
 | Real GitHub profile                          | [rajveer-r-sharma](https://github.com/rajveer-r-sharma)                                                                                                                      |
-| Real LinkedIn profile                        | Awaiting Rajveer's exact URL                                                                                                                                                 |
-| Résumé                                       | Awaiting Rajveer's reviewed, public-safe résumé                                                                                                                              |
-| Portfolio repository                         | Not created or identified yet; add its real URL before submission                                                                                                            |
-| Portfolio prototype/site                     | Not built yet; optional at this checkpoint                                                                                                                                   |
+| Real LinkedIn profile                        | Not created; required profile or an instructor-approved alternative remains unresolved                                                                                                                                                 |
+| Résumé                                       | [Reviewed project-based draft](https://rajveer-r-sharma.github.io/ux-portfolio/resume/)                                                                                                                              |
+| Portfolio repository                         | [ux-portfolio](https://github.com/rajveer-r-sharma/ux-portfolio)                                                                                                            |
+| Portfolio prototype/site                     | [Layout A](https://rajveer-r-sharma.github.io/ux-portfolio/) · [Layout B](https://rajveer-r-sharma.github.io/ux-portfolio/b/)                                                                                                                                   |
 | Plan feedback                                | [Review request #3](https://github.com/rajveer-r-sharma/Brand-Studio-Webpage/issues/3); response pending                                                                     |
 
 Keep the career reflection private in Canvas. The public plan needs only the role, relevant research references and project decisions.
@@ -29,7 +29,7 @@ Keep the career reflection private in Canvas. The public plan needs only the rol
 - **Proposed reader:** a design hiring manager deciding whether to invite an early-career applicant to an interview.
 - **Goal:** let that reader understand a user problem, identify Rajveer's own contribution, inspect a decision and its evidence, and open the related work.
 - **Desired impression, proposed:** clear, thoughtful and honest about evidence.
-- **Career-research connection:** a target role was confirmed in this chat, but a career research source or saved role comparison was not supplied. Add a public role source and one relevant skill from the earlier career research after Rajveer identifies it. Keep personal reflections in Canvas.
+- **Career-research connection:** [Published career research](https://rajveer-r-sharma.github.io/ux-portfolio/research/) connects DoorDash’s testing/improvement duties and Figma’s flow/prototype duties to showing decisions and evidence in case studies. Full reflection and personal eligibility details stay private.
 
 ## Two ways a hiring manager can reach evidence
 
@@ -59,7 +59,7 @@ Text wireframes:
 
 **Recommendation for review:** A. Use warm white, dark navy, a readable sans-serif, a clear heading hierarchy and generous spacing. Let screenshots illustrate specific decisions. A short contribution statement beside each project makes the intended UX/UI evidence easier to find.
 
-**Final choice:** A — case studies first. Rajveer chose it because it immediately addresses the issue and feels more urgent than B. Lead each story with its user problem, then show the contribution and evidence so the reader can quickly understand the purpose. The first build will include the overview and both case studies. Save project filtering and animation for later.
+**Personal choice, pending peer comparison:** A — case studies first. Rajveer chose it because it immediately addresses the issue and feels more urgent than B. Lead each story with its user problem, then show the contribution and evidence so the reader can quickly understand the purpose. Both published layouts include the overview and both case studies. Their previews are illustrations, not screenshots. Save project filtering and animation for later.
 
 ## Compare implementation tools
 
@@ -103,10 +103,10 @@ These are planned acceptance checks, not completed tests.
 
 - **Problem:** a student needs to find a suitable time and price for one tutoring session.
 - **Own contribution:** Rajveer reported a November 30 Wyzant homepage check, supported showing price/time information early, and explained the possible time-saving benefit.
-- **Team contribution:** Jishnu gathered the draft research and checked the three sources. Attribute shared work to the team.
+- **Team contribution:** Jishnu gathered the draft research, checked the three sources and built both booking versions, shared booking logic and automated tests with AI assistance.
 - **Evidence:** research record and actual contribution commits; link review issues with their real current status.
 - **Decision:** browse-first, single-session focus. Price/time visibility and trust benefits remain hypotheses.
-- **Limits:** research-stage project. The personal Varsity Tutors review and feedback retries were still pending in the latest inspected record. Do not describe a working booking app or validated business result.
+- **Current state and limits:** both booking demos are built. Rajveer completed the Varsity Tutors homepage check and reported keyboard, narrow-layout, reload and missing-time checks in both versions. [Group PR #6](https://github.com/JishnuMukh/IS117-group-business/pull/6) records those contributions. Independent code/demo-data review and feedback follow-ups remain pending; no validated business outcome is claimed.
 
 ## React documentary and one site example
 
@@ -167,8 +167,8 @@ The assignment asks the team/student to contact Professor Williams while waiting
 
 ## Before submission
 
-- Layout A and Next.js are chosen; review the remaining content before implementation.
-- Supply the career-research reference, actual LinkedIn URL, public résumé and portfolio repository link.
+- Both layouts are built with Next.js; complete the real classmate comparison.
+- Career research, reviewed résumé draft and repository links are available above. Resolve the missing LinkedIn profile and the planned downloadable PDF (browser printing is available).
 - Documentary learning explanation completed December 9; the learner reviewed and approved the summary.
 - Obtain classmate feedback, revise the plan and record the retry.
 - Check all URLs and publish the reviewed Plan in this existing record.

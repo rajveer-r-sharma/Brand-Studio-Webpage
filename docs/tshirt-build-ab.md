@@ -11,7 +11,7 @@ PR #6 was approved and merged on December 9, 2026. Deployment is tracked in [the
 - https://rajveer-r-sharma.github.io/Brand-Studio-Webpage/checkout-a.html
 - https://rajveer-r-sharma.github.io/Brand-Studio-Webpage/checkout-b.html
 
-Clone the repository, check out feature/tshirt-checkout-ab, use Node 22.16+ or 24+, run npm ci and npm run preview. Open the printed local address with /checkout-a.html or /checkout-b.html. Run npm run check for verification; install Chromium with npm run setup:browser if needed.
+Clone the repository, check out main, use Node 22.16+ or 24+, run npm ci and npm run preview. Open the printed local address with /checkout-a.html or /checkout-b.html. Run npm run check for verification; install Chromium with npm run setup:browser if needed.
 
 ## Checks actually run
 
