@@ -6,7 +6,7 @@ December 9, 2026. [Plan](tshirt-plan.md) · [Implementation and review: PR #6](h
 
 A is public/checkout-a.html (choices and confirmation on one page). B is public/checkout-b.html (choose, review, confirm). Both share orders.js, checkout.js, data and history. The original storefront links to both.
 
-Publication is pending merge approval. Intended Pages routes after publication:
+PR #6 was approved and merged on December 9, 2026. Deployment is tracked in [the publishing workflow](https://github.com/rajveer-r-sharma/Brand-Studio-Webpage/actions/runs/48387964085). Pages routes:
 
 - https://rajveer-r-sharma.github.io/Brand-Studio-Webpage/checkout-a.html
 - https://rajveer-r-sharma.github.io/Brand-Studio-Webpage/checkout-b.html
