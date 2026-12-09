@@ -1,5 +1,7 @@
 # Class Staple — IS117 Brand Studio
 
+[T-shirt Improve](docs/tshirt-improve.md) — confirmation clarity change; reviewer retry pending.
+
 [T-shirt Research](https://rajveer-r-sharma.github.io/Brand-Studio-Webpage/research.html) — page prepared on this branch; publication and real peer review pending.
 
 [T-shirt Plan](docs/tshirt-plan.md) · [T-shirt Build A/B](docs/tshirt-build-ab.md) — demo checkout comparison; merged with peer review pending.

@@ -103,7 +103,29 @@ form.addEventListener("submit", (event) => {
     const order = placeOrder(localStorage, choice());
     completed = true;
     error.hidden = true;
-    status.textContent = `Demo order saved: ${order.reference}. Total: ${money(order.totalCents)}. Nothing was charged. Find the same reference and total in Order history after reloading.`;
+    const savedHeading = document.createElement("h2");
+    savedHeading.textContent = "Your demo order is saved";
+    const savedReference = document.createElement("p");
+    savedReference.textContent = `Order reference: ${order.reference}`;
+    const savedTotal = document.createElement("p");
+    savedTotal.className = "total";
+    savedTotal.textContent = `Total: ${money(order.totalCents)}`;
+    const savedNote = document.createElement("p");
+    savedNote.textContent =
+      "You're finished. Nothing was charged. Your order is saved in this browser. Reload and find the same reference and total in Order history.";
+    const historyLink = document.createElement("a");
+    historyLink.href = "#history";
+    historyLink.textContent = "View saved order in history";
+    status.replaceChildren(
+      savedHeading,
+      savedReference,
+      savedTotal,
+      savedNote,
+      historyLink,
+    );
+    choices.hidden = true;
+    review.hidden = true;
+    next.hidden = true;
     confirm.disabled = true;
     form.querySelectorAll("select, input").forEach((field) => {
       field.disabled = true;

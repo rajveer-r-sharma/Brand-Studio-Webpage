@@ -91,7 +91,21 @@
 #order-status:not(:empty) {
   padding: 1rem;
   border: 2px solid #23543b;
+  background: #edf6ef;
   overflow-wrap: anywhere;
+}
+
+.checkout #order-status h2 {
+  font-size: clamp(1.6rem, 4vw, 2rem);
+  line-height: 1.2;
+  margin-bottom: 1rem;
+}
+
+#order-status a {
+  display: inline-block;
+  padding: 0.75rem 0;
+  margin-top: 0.5rem;
+  font-weight: 700;
 }
 
 .order-history {
