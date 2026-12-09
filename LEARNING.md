@@ -23,3 +23,9 @@ AI cloned and installed the starter, created the issue and feature branch, resea
 See [SPEC.md](SPEC.md) and [issue #1](https://github.com/rajveer-r-sharma/Brand-Studio-Webpage/issues/1) for decisions and check details. Full browser-suite verification and the pull request remain pending.
 
 **Next step:** Verify GitHub checks, then review the pull request and decide whether to merge.
+
+## Documentary connection — December 9, 2026
+
+**Review status:** Rajveer explicitly confirmed the summary is accurate before publication.
+
+After the quantity example, Rajveer explained that keeping the displayed total matched to quantity lets shoppers know the amount and prevents confusion: one demo shirt is $28 and two are $56. AI supplied the state example and the reusable portfolio component connection. The documentary learning step used the instructor-accepted alternative. See [the plan explanation](docs/plan.md#react-documentary-and-one-site-example).

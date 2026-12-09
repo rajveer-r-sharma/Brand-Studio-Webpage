@@ -110,19 +110,19 @@ These are planned acceptance checks, not completed tests.
 
 ## React documentary and one site example
 
-**Source checked December 6, 2026:** captions exported directly from the [assigned React documentary](https://www.youtube.com/watch?v=8pDqJVdNa44). Codex reviewed the relevant transcript passages, not the full audiovisual film. Rajveer's viewing and personal explanation remain pending.
+**Source checked December 6, 2026:** captions exported directly from the [assigned React documentary](https://www.youtube.com/watch?v=8pDqJVdNa44). Follow-up completed December 9, 2026 using the instructor-accepted alternative. Rajveer supplied the transcript and explained the shopper benefit after an example.
 
 **Documentary connection:** at [9:06–9:43](https://www.youtube.com/watch?v=8pDqJVdNa44&t=546s), the speakers describe expressing the interface again when information changes while minimizing actual updates. At [11:03–11:26](https://www.youtube.com/watch?v=8pDqJVdNa44&t=663s), they explain how manually coordinating screen updates created complexity and bugs.
 
-**Draft explanation for Rajveer to review and revise:** React helps keep what a visitor sees matched to the current information. On the T-shirt site, the selected size and the items in the demo bag are changing information, or state. In a React version, choosing M would update the selected-size state. Pressing Add to demo bag would first check that a size is selected, then update the bag state so the item list and count show the new bag. React would handle updating the screen from that information. The size check is still a rule the developer must write; React does not automatically prevent invalid items.
+**Site explanation:** Selected size and quantity are changing information, or state. In a React implementation, updating quantity would trigger rendering the matching order summary. React does not automatically calculate prices or save orders after reload; the developer must implement those rules and storage. The current T-shirt store implements them in plain JavaScript.
 
-The current T-shirt site uses plain JavaScript, not React. Its [shop code](../public/shop.js) reads the selected size, validates it and updates the bag display manually. This example explains how the same behavior could be represented in React; it does not propose rebuilding the storefront.
+**Rajveer's explanation, after an example:** “Keeping the displayed total matched to the selected quantity matters because shoppers need to know exactly how much they will pay. If they increase the quantity from one shirt to two, the total should automatically update from $28 to $56. This prevents confusion.” These are demo totals; no real payment is taken.
 
-**Portfolio connection:** in the planned Next.js portfolio, a reusable ProjectCard component could show the title, contribution and evidence links for either project. Different project information would be passed into the same component. A later project filter could use state, but the first version only needs both cards visible.
+**Portfolio connection:** the Next.js portfolio reuses its Preview component with different project information in both layouts and the project articles. A component is a reusable page piece; this keeps the project previews consistent without duplicating their implementation.
 
-**Technical check:** [React's official state guide](https://react.dev/learn/state-a-components-memory) explains that state remembers information between renders and updating it triggers a new render. This supports the explanation above. No new code or browser test was needed for this documentation change.
+**Technical reference:** [React's official state guide](https://react.dev/learn/state-a-components-memory). This is a documentation update, not a new implementation or browser test.
 
-**Learner response still needed:** watch the documentary, review the draft and explain the idea in your own words before treating this requirement as complete.
+**Status:** explanation recorded; documentary learning step completed through the accepted alternative. Rajveer confirmed the explanation summary is accurate before publication.
 
 ## Keyboard, phone and privacy plan
 
@@ -169,7 +169,7 @@ The assignment asks the team/student to contact Professor Williams while waiting
 
 - Layout A and Next.js are chosen; review the remaining content before implementation.
 - Supply the career-research reference, actual LinkedIn URL, public résumé and portfolio repository link.
-- Watch the documentary and revise the transcript-based draft into a personal explanation.
+- Documentary learning explanation completed December 9; the learner reviewed and approved the summary.
 - Obtain classmate feedback, revise the plan and record the retry.
 - Check all URLs and publish the reviewed Plan in this existing record.
 - Submit one direct link to Plan. Keep the private career reflection in Canvas.
