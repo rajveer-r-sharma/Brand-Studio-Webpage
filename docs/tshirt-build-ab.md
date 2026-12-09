@@ -28,7 +28,7 @@ The assistant's separate local visual preview timed out. Automated checks are no
 
 ## Choice and contribution
 
-Rajveer prefers A because all the information is visible, correction stays on the same page and there are fewer navigation steps. Faster use remains a hypothesis until measured. Codex implemented the shared order logic, layouts and tests from the approved plan. No real payment, delivery or customer data collection is included.
+**Chosen version: A.** I confirmed this choice after Jishnu’s comparison. Everything is visible on one page, corrections do not require moving between steps, and Jishnu found navigation easier with no hesitation. This supports choosing A; it does not establish a measured speed improvement. Codex implemented the shared order logic, layouts and tests from the approved plan. No real payment, delivery or customer data collection is included.
 
 ## Peer comparison and Improve
 
