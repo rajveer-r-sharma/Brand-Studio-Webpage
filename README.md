@@ -1,5 +1,7 @@
 # Class Staple — IS117 Brand Studio
 
+[T-shirt Plan](docs/tshirt-plan.md) · [T-shirt Build A/B](docs/tshirt-build-ab.md) — demo checkout comparison; publication and peer review pending.
+
 [Portfolio Build A/B](docs/portfolio-build-ab.md) — both layouts, setup, check results and pending peer review.
 
 [Personal portfolio Plan](docs/plan.md) — UX/UI direction, layout options, user stories and checks. Draft awaiting learner and peer review.
