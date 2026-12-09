@@ -1,6 +1,6 @@
 # Improve — T-shirt
 
-Updated December 9, 2026. The improvement is published through PR #12. Jishnu’s successful retry was reported in this chat; I reviewed and approved the summary below before publication.
+Updated December 9, 2026. The confirmation improvement is published through PR #12, and saved-order deletion through PR #15. Jishnu’s successful retry was reported in this chat; I reviewed and approved the summary below before publication.
 
 ## Version and feedback
 
@@ -41,6 +41,16 @@ This supports resolving the reported confirmation confusion for this reviewer. I
 
 I reported that Jishnu explained the offer as “$28 white shirt for each.” This identifies a white shirt priced at $28 per item. The store is a demo and takes no payment.
 
-## Remaining assignment details
+## Saved-order deletion and retry
 
-I have not yet tried Jishnu’s store without guidance, so swapping reviewer roles remains pending. The offer explanation, initial feedback, published change and successful retry are recorded, but the whole Improve assignment is not complete until the role swap is done. The retry is also recorded in issue #11. No Canvas submission is claimed for this checkpoint.
+[Issue #14](https://github.com/rajveer-r-sharma/Brand-Studio-Webpage/issues/14) tracks removing individual saved demo orders. [PR #15](https://github.com/rajveer-r-sharma/Brand-Studio-Webpage/pull/15) adds a Delete saved order button in both versions. Confirmation identifies the reference and total; cancel keeps the record. Successful deletion removes only that record from browser storage. Other orders retain their original references and totals. Storage failures do not report successful deletion. This deletes a whole saved demo order, not one shirt from a completed order.
+
+Learner-reviewed retry summary: Jishnu tested both versions. Canceling deletion kept the order. Confirming deletion removed it after reload, while other orders kept their original references and totals. I reported these results and approved this summary before publication. The assistant did not observe this session.
+
+Formatting, lint and all 15 rule/server tests passed. The [full GitHub checks passed on the merged change](https://github.com/rajveer-r-sharma/Brand-Studio-Webpage/actions/runs/48427352193), including browser tests for cancellation, deletion, reload and shared history. Both published checkout pages and shared scripts matched the checked implementation. Codex implemented the change and automated checks; the real reviewer retry is recorded separately above.
+
+## Reciprocal review and submission
+
+The [existing reciprocal-review record](https://rajveer-r-sharma.github.io/ux-portfolio/improve/) includes the review of Jishnu’s T-shirt store, his quantity and Remove one changes, and the successful retry. The earlier role-swap-pending note is superseded by that record.
+
+The offer explanation, feedback, published changes, retries and reciprocal review are recorded. No Canvas submission is claimed for this checkpoint.

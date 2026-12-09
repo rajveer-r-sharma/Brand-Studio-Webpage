@@ -29,3 +29,9 @@ See [SPEC.md](SPEC.md) and [issue #1](https://github.com/rajveer-r-sharma/Brand-
 **Review status:** Rajveer explicitly confirmed the summary is accurate before publication.
 
 After the quantity example, Rajveer explained that keeping the displayed total matched to quantity lets shoppers know the amount and prevents confusion: one demo shirt is $28 and two are $56. AI supplied the state example and the reusable portfolio component connection. The documentary learning step used the instructor-accepted alternative. See [the plan explanation](docs/plan.md#react-documentary-and-one-site-example).
+
+## Saved-order deletion retry
+
+**Review status:** The learner explicitly approved this summary before publication.
+
+Jishnu tested both versions. Canceling deletion kept the order. Confirming deletion removed it after reload, while other orders kept their original references and totals. The learner relayed the results; the assistant did not observe the session. Codex implemented deletion and automated checks. See [the Improve record](docs/tshirt-improve.md#saved-order-deletion-and-retry), [issue #14](https://github.com/rajveer-r-sharma/Brand-Studio-Webpage/issues/14) and [PR #15](https://github.com/rajveer-r-sharma/Brand-Studio-Webpage/pull/15).
