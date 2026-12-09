@@ -1,6 +1,11 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { placeOrder, readOrders, STORAGE_KEY } from "../public/orders.js";
+import {
+  placeOrder,
+  readOrders,
+  deleteOrder,
+  STORAGE_KEY,
+} from "../public/orders.js";
 const storage = () => {
   const data = new Map();
   return {
@@ -57,4 +62,30 @@ test("storage failure is reported to caller", () => {
     },
   };
   assert.throws(() => placeOrder(s, choice), /blocked/);
+});
+
+test("deleting one order preserves the others and survives reading again", () => {
+  const s = storage();
+  const first = placeOrder(s, choice);
+  const second = placeOrder(s, { ...choice, quantity: "1" });
+  assert.equal(deleteOrder(s, first.reference), true);
+  assert.deepEqual(readOrders(s), [second]);
+  assert.equal(deleteOrder(s, first.reference), false);
+  assert.equal(deleteOrder(s, second.reference), true);
+  assert.deepEqual(readOrders(s), []);
+});
+test("failed or corrupt storage never reports a successful deletion", () => {
+  const s = storage();
+  const order = placeOrder(s, choice);
+  const blocked = {
+    ...s,
+    setItem: () => {
+      throw new Error("blocked");
+    },
+  };
+  assert.throws(() => deleteOrder(blocked, order.reference), /blocked/);
+  assert.deepEqual(readOrders(s), [order]);
+  s.setItem(STORAGE_KEY, "broken");
+  assert.throws(() => deleteOrder(s, order.reference));
+  assert.equal(s.getItem(STORAGE_KEY), "broken");
 });

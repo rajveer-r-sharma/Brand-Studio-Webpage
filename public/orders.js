@@ -57,3 +57,11 @@ export function placeOrder(storage, choice) {
   storage.setItem(STORAGE_KEY, JSON.stringify([...orders, order]));
   return order;
 }
+
+export function deleteOrder(storage, reference) {
+  const orders = readOrders(storage);
+  const remaining = orders.filter((order) => order.reference !== reference);
+  if (remaining.length === orders.length) return false;
+  storage.setItem(STORAGE_KEY, JSON.stringify(remaining));
+  return true;
+}

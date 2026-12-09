@@ -58,6 +58,32 @@ for (const version of ["a", "b"]) {
     await page.goto(`/checkout-${version === "a" ? "b" : "a"}.html`);
     await expect(page.locator("#order-list")).toContainText(reference);
   });
+  test(`Checkout ${version}: cancel deletion, delete, reload and shared history`, async ({
+    page,
+  }) => {
+    await page.goto(`/checkout-${version}.html`);
+    await page.getByLabel("Size", { exact: true }).selectOption("M");
+    if (version === "b")
+      await page
+        .getByRole("button", { name: "Review order", exact: true })
+        .click();
+    await page
+      .getByRole("button", { name: "Place demo order", exact: true })
+      .click();
+    const remove = page.getByRole("button", { name: /Delete saved order/ });
+    page.once("dialog", (dialog) => dialog.dismiss());
+    await remove.click();
+    await expect(page.locator("#order-list li")).toHaveCount(1);
+    page.once("dialog", (dialog) => dialog.accept());
+    await remove.click();
+    await expect(page.locator("#order-list li")).toHaveCount(0);
+    await expect(page.locator("#history")).toBeFocused();
+    await expect(page.locator("#order-status")).toContainText("deleted");
+    await page.reload();
+    await expect(page.locator("#empty-history")).toBeVisible();
+    await page.goto(`/checkout-${version === "a" ? "b" : "a"}.html`);
+    await expect(page.locator("#order-list li")).toHaveCount(0);
+  });
   test(`Checkout ${version}: phone and accessibility`, async ({ page }) => {
     await page.setViewportSize({ width: 375, height: 812 });
     await page.goto(`/checkout-${version}.html`);

@@ -3,6 +3,7 @@ import {
   UNIT_CENTS,
   readOrders,
   placeOrder,
+  deleteOrder,
   validateChoice,
 } from "./orders.js";
 const form = document.querySelector("#checkout-form");
@@ -19,6 +20,7 @@ const total = document.querySelector("#order-total");
 const history = document.querySelector("#order-list");
 const historyError = document.querySelector("#history-error");
 let completed = false;
+let currentSavedReference = null;
 function choice() {
   return {
     size: form.elements.size.value,
@@ -56,7 +58,38 @@ function showHistory() {
       heading.textContent = order.reference;
       const detail = document.createElement("p");
       detail.textContent = `${order.quantity} white T-shirt${order.quantity === 1 ? "" : "s"} · Size ${order.size} · ${money(order.totalCents)} · ${order.demoName}${order.pairing ? ` · ${order.pairing} trousers styling idea` : ""}`;
-      item.append(heading, detail);
+      const remove = document.createElement("button");
+      remove.type = "button";
+      remove.textContent = "Delete saved order";
+      remove.setAttribute(
+        "aria-label",
+        `Delete saved order ${order.reference}`,
+      );
+      remove.addEventListener("click", () => {
+        if (
+          !window.confirm(
+            `Delete demo order ${order.reference} (${money(order.totalCents)}) from this browser? This cannot be undone. Nothing was charged.`,
+          )
+        )
+          return;
+        try {
+          deleteOrder(localStorage, order.reference);
+          if (currentSavedReference === order.reference) {
+            status.textContent =
+              "This demo order was deleted from this browser. Nothing was charged.";
+            currentSavedReference = null;
+          }
+          showHistory();
+          document.querySelector("#history-status").textContent =
+            `Demo order ${order.reference} deleted from this browser.`;
+          document.querySelector("#history").focus();
+        } catch {
+          historyError.textContent =
+            "The order could not be deleted. Storage may be blocked or damaged. No deletion was confirmed.";
+          historyError.focus();
+        }
+      });
+      item.append(heading, detail, remove);
       history.append(item);
     }
   } catch {
@@ -102,6 +135,7 @@ form.addEventListener("submit", (event) => {
   try {
     const order = placeOrder(localStorage, choice());
     completed = true;
+    currentSavedReference = order.reference;
     error.hidden = true;
     const savedHeading = document.createElement("h2");
     savedHeading.textContent = "Your demo order is saved";
@@ -142,6 +176,7 @@ form.addEventListener("submit", (event) => {
 });
 document.querySelector("#new-order").addEventListener("click", () => {
   completed = false;
+  currentSavedReference = null;
   form.reset();
   form.querySelectorAll("select, input").forEach((field) => {
     field.disabled = false;
