@@ -37,6 +37,10 @@ I reviewed and approved this summary before publication. I relayed this feedback
 
 This supports resolving the reported confirmation confusion for this reviewer. It is one person's feedback, not a measured improvement for all shoppers. Exact retry order values and elapsed time were not supplied. Version A remains my choice; both versions remain available.
 
+## Offer explanation
+
+I reported that Jishnu explained the offer as “$28 white shirt for each.” This identifies a white shirt priced at $28 per item. The store is a demo and takes no payment.
+
 ## Remaining assignment details
 
-Whether Jishnu explained the offer and whether we swapped reviewer roles have not yet been recorded. The purchase comparison and retry do not establish those details. Confirm them before treating the entire Improve assignment as complete. Publish the approved retry summary and link it in issue #11 before closing that issue. No Canvas submission is claimed for this checkpoint.
+I have not yet tried Jishnu’s store without guidance, so swapping reviewer roles remains pending. The offer explanation, initial feedback, published change and successful retry are recorded, but the whole Improve assignment is not complete until the role swap is done. The retry is also recorded in issue #11. No Canvas submission is claimed for this checkpoint.
