@@ -40,7 +40,7 @@ Jishnu tested both versions. Canceling deletion kept the order. Confirming delet
 
 **Review status:** The learner approved this summary before publication.
 
-Jishnu identified my audience as high school and college students who want a simple shirt that matches their outfits. He opened ASKET and said its garment measurements show why my demo-size disclaimer is important. He suggested checking whether shoppers can see the disclaimer clearly. The later visibility check is recorded below. The learner reported the feedback; the assistant did not observe the discussion. Required Research issues remain outstanding.
+Jishnu identified my audience as high school and college students who want a simple shirt that matches their outfits. He opened ASKET and said its garment measurements show why my demo-size disclaimer is important. He suggested checking whether shoppers can see the disclaimer clearly. The later visibility check is recorded below. The learner reported the feedback; the assistant did not observe the discussion. At that checkpoint the required Research issues were outstanding. The T-shirt issue count is now met and four fixes are published; personal retries remain pending. See the current [Research feedback record](docs/tshirt-research.md#peer-review-and-submission-gaps).
 
 ## Disclaimer visibility check
 

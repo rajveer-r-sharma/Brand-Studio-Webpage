@@ -9,7 +9,7 @@ This is the durable agreement between the learner and agent. Keep it concise and
 - Stage: BRAND-001 kept and merged into main on 2026-11-16.
 - Current feature: `BRAND-001` — first branded storefront and live style guide.
 - Status: [Pull request #2](https://github.com/rajveer-r-sharma/Brand-Studio-Webpage/pull/2) merged after full GitHub checks passed and the learner approved the merge. Scope agreed. Work is on `feature/brand-001` ([issue #1](https://github.com/rajveer-r-sharma/Brand-Studio-Webpage/issues/1)).
-- Current follow-up: finish the separate Research issues and remaining course submissions; the store, portfolio and their review records are published.
+- Current follow-up: record the pending Research reviewer retries and finish remaining course submissions; the store, portfolio and their review records are published.
 
 ## Product boundary
 
@@ -121,3 +121,7 @@ The product section now offers “Try demo checkout” linking to the chosen one
 ## Research feedback follow-up — issue #28
 
 The homepage demo bag now shows the fictional $28 unit price, each grouped line’s subtotal and the total. Integer-cent calculations keep the total tied to shirt count; optional styling reminders add no charge. The existing browser checks now cover missing-size rejection at $0, one shirt at $28, two same-size shirts grouped at $56, a third shirt in a different size at $84, and empty/reload at $0. This addresses [issue #28](https://github.com/rajveer-r-sharma/Brand-Studio-Webpage/issues/28); reviewer retry remains pending. The temporary homepage bag remains separate from saved checkout orders.
+
+## Research publication status
+
+The four received T-shirt issues (#25–#28) are fixed and published through PRs #29, #31, #32 and #33. Each issue includes a thank-you, a description of the change, a retry request and an invitation to reopen. They are closed as fixed; personal reviewer retry results are not yet recorded. See [the current Research table](docs/tshirt-research.md#peer-review-and-submission-gaps). This status supersedes earlier “publication pending” notes above; it does not replace the pending human checks.
