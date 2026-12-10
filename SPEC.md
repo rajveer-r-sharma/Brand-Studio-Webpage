@@ -9,11 +9,11 @@ This is the durable agreement between the learner and agent. Keep it concise and
 - Stage: BRAND-001 kept and merged into main on 2026-11-16.
 - Current feature: `BRAND-001` — first branded storefront and live style guide.
 - Status: [Pull request #2](https://github.com/rajveer-r-sharma/Brand-Studio-Webpage/pull/2) merged after full GitHub checks passed and the learner approved the merge. Scope agreed. Work is on `feature/brand-001` ([issue #1](https://github.com/rajveer-r-sharma/Brand-Studio-Webpage/issues/1)).
-- Next small decision: Submit the repository URL in Canvas.
+- Current follow-up: finish the separate Research issues and remaining course submissions; the store, portfolio and their review records are published.
 
 ## Product boundary
 
-The product is the same white T-shirt throughout the comparison. The baseline offers a size selector and temporary demo bag. No real orders, payment, accounts, or persistence. Keep product facts stable between directions; do not add unsupported claims about materials, manufacturing, sustainability, fit, delivery, scarcity, reviews, or sales.
+The product is the same white T-shirt throughout the comparison. The baseline offers a size selector and temporary demo bag. No real orders, payment or accounts. The later demo checkouts save fictional orders in browser storage; the original storefront bag remains temporary. Keep product facts stable between directions; do not add unsupported claims about materials, manufacturing, sustainability, fit, delivery, scarcity, reviews, or sales.
 
 ## Audience hypotheses
 
@@ -88,7 +88,7 @@ Write a short result and link only evidence that exists. A passing browser check
 
 ## Later
 
-No follow-up is selected. After keeping `BRAND-001`, choose one next cycle: perhaps a brand story, a supported fit guide, or richer demo-bag behavior. Agree its scope and add one new spec ID at that time.
+Later approved work is complete: both demo checkouts, saved-order history, confirmation clarity and individual saved-order deletion. See [Plan](docs/tshirt-plan.md), [Build A/B](docs/tshirt-build-ab.md) and [Improve](docs/tshirt-improve.md) for the current evidence.
 
 ## Implementation check — 2026-11-16
 
@@ -100,4 +100,4 @@ In the available browser, pressing Add to demo bag without a size showed the siz
 
 ## Final keep decision
 
-The learner approved merging PR #2 after reviewing the passing checks and the purpose of merging the feature branch into main. [PR #2](https://github.com/rajveer-r-sharma/Brand-Studio-Webpage/pull/2) was verified merged on 2026-11-16 as ecac7a3fb0f46704afdbf14be5f3da98e9cf9bee. Publishing is optional and has not been requested.
+The learner approved merging PR #2 after reviewing the passing checks and the purpose of merging the feature branch into main. [PR #2](https://github.com/rajveer-r-sharma/Brand-Studio-Webpage/pull/2) was verified merged on 2026-11-16 as ecac7a3fb0f46704afdbf14be5f3da98e9cf9bee. The store was subsequently published; current live versions and reviewer results are linked in the Build A/B and Improve records.
