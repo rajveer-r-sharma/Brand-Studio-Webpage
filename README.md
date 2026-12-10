@@ -2,7 +2,7 @@
 
 [T-shirt Improve](docs/tshirt-improve.md) — confirmation clarity and saved-order deletion published; successful reviewer retries recorded.
 
-[T-shirt Research](https://rajveer-r-sharma.github.io/Brand-Studio-Webpage/research.html) — published; source/audience feedback and disclaimer check recorded. The T-shirt peer issue count is met; feedback decisions and retries remain open.
+[T-shirt Research](https://rajveer-r-sharma.github.io/Brand-Studio-Webpage/research.html) — published; source/audience feedback and disclaimer check recorded. The T-shirt peer issue count is met; all four received issues are fixed and published, with personal reviewer retries pending.
 
 [T-shirt Plan](docs/tshirt-plan.md) · [T-shirt Build A/B](docs/tshirt-build-ab.md) — published comparison and completed Plan review; checkout fixes and retries are recorded.
 
