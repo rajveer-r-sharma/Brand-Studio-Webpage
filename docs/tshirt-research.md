@@ -63,8 +63,14 @@ Codex located and compared sources and drafted this record. Rajveer supplied the
 
 ## Peer review and submission gaps
 
-I reviewed and approved this feedback summary before publication. Jishnu identified my audience as high school and college students who want a simple shirt that matches their outfits. He opened ASKET and said its garment measurements show why my demo-size disclaimer is important. He suggested checking whether shoppers can see the disclaimer clearly. This visibility test is suggested, not completed.
+I reviewed and approved this feedback summary before publication. Jishnu identified my audience as high school and college students who want a simple shirt that matches their outfits. He opened ASKET and said its garment measurements show why my demo-size disclaimer is important. He suggested checking whether shoppers can see the disclaimer clearly. The follow-up visibility check is recorded below.
 
 The assignment also requires 3–5 useful issues per classmate, per project for the T-shirt and portfolio research round. This remains outstanding; generic self-created tracking issues do not satisfy it. Obtain the classmate's relevant project links and review actual evidence before opening issues. If waiting on a reviewer, contact Professor Williams as required; no contact is claimed.
 
 Before submission: complete the required peer issues and submit the direct Research link with a note on remaining gaps.
+
+## Disclaimer visibility follow-up
+
+I reviewed and approved this summary before publication: I asked a classmate who had not been told about the note what the page said about fit. He reported noticing the disclaimer and understanding that the demo provides no real garment measurements. He found it visible enough. This is one classmate’s feedback, not proof that every shopper will notice it.
+
+This result supports keeping the current disclaimer placement for now. No completion time, reviewer name or specific checkout version was supplied, so this record does not claim a test of both versions. Required research issues remain outstanding.

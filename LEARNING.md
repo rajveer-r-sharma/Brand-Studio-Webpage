@@ -40,4 +40,10 @@ Jishnu tested both versions. Canceling deletion kept the order. Confirming delet
 
 **Review status:** The learner approved this summary before publication.
 
-Jishnu identified my audience as high school and college students who want a simple shirt that matches their outfits. He opened ASKET and said its garment measurements show why my demo-size disclaimer is important. He suggested checking whether shoppers can see the disclaimer clearly. This visibility test is suggested, not completed. The learner reported the feedback; the assistant did not observe the discussion. Required Research issues remain outstanding.
+Jishnu identified my audience as high school and college students who want a simple shirt that matches their outfits. He opened ASKET and said its garment measurements show why my demo-size disclaimer is important. He suggested checking whether shoppers can see the disclaimer clearly. The later visibility check is recorded below. The learner reported the feedback; the assistant did not observe the discussion. Required Research issues remain outstanding.
+
+## Disclaimer visibility check
+
+**Review status:** The learner approved this summary before publication.
+
+I asked a classmate who had not been told about the note what the page said about fit. He reported noticing the disclaimer and understanding that the demo provides no real garment measurements. He found it visible enough. This is one classmate’s feedback, not proof that every shopper will notice it. The learner relayed this observation; the assistant did not observe the session. The specific checkout version was not recorded.
