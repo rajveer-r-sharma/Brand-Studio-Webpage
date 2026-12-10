@@ -132,3 +132,41 @@ test("the optional trouser preview keeps the chosen pairing with its tee", async
   await expect(page.locator("#bag-items")).toContainText("Navy trousers");
   await expect(page.locator("#bag-count")).toHaveText("1");
 });
+
+for (const colorScheme of ["light", "dark"]) {
+  test(`outfit images match both captions in ${colorScheme} settings`, async ({
+    page,
+  }) => {
+    await page.emulateMedia({ colorScheme });
+    await page.goto("/");
+    for (const color of ["Navy", "Black"]) {
+      await page.getByRole("radio", { name: color, exact: true }).check();
+      await expect(page.locator("#look-caption")).toHaveText(
+        `White tee with ${color.toLowerCase()} trousers`,
+      );
+      await expect(page.locator(".outfit-shirt")).toHaveAttribute(
+        "src",
+        "assets/white-shirt.svg",
+      );
+      await expect(page.locator(".outfit-trousers")).toHaveAttribute(
+        "src",
+        `assets/trousers-${color.toLowerCase()}.svg`,
+      );
+      await expect
+        .poll(() =>
+          page
+            .locator(".outfit img")
+            .evaluateAll((images) =>
+              images.every((img) => img.complete && img.naturalWidth > 0),
+            ),
+        )
+        .toBe(true);
+      await page.setViewportSize({ width: 375, height: 812 });
+      expect(
+        await page.evaluate(
+          () => document.documentElement.scrollWidth <= window.innerWidth,
+        ),
+      ).toBe(true);
+    }
+  });
+}

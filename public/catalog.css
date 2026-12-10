@@ -118,22 +118,19 @@
   background: var(--color-soft);
   gap: 0.5rem;
   padding: 1rem;
-  color: #243954;
+  color-scheme: only light;
 }
 
 .outfit-shirt {
   width: 50%;
   height: 10rem;
-  background: url("assets/white-shirt.svg") center/contain no-repeat;
+  object-fit: contain;
 }
 
-.outfit svg {
+.outfit-trousers {
   width: 36%;
   height: 9rem;
-}
-
-#look[data-color="Black"] .outfit {
-  color: #29292b;
+  object-fit: contain;
 }
 
 .catalog .wrap {
