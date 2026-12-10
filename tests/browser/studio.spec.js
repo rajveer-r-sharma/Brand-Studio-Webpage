@@ -10,6 +10,7 @@ test("negative: choosing no size explains the problem and keeps the bag empty", 
     .click();
   await expect(page.locator("#size-error")).toBeVisible();
   await expect(page.locator("#size-error")).not.toBeEmpty();
+  await expect(page.locator("#bag-total")).toHaveText("$0.00 USD");
   await expect(page.locator("#bag-count")).toHaveText("0");
 });
 
@@ -23,17 +24,30 @@ test("positive: a shopper can choose sizes, add items, and empty the demo bag", 
     .click();
   await expect(page.locator("#bag-count")).toHaveText("1");
   await expect(page.locator("#bag-status")).toContainText("M");
+  await expect(page.locator("#bag-total")).toHaveText("$28.00 USD");
+  await expect(page.locator("#bag-items")).toContainText("$28.00 USD each");
+  await page
+    .getByRole("button", { name: "Add to demo bag", exact: true })
+    .click();
+  await expect(page.locator("#bag-items li")).toHaveCount(1);
+  await expect(page.locator("#bag-items")).toContainText("Quantity 2");
+  await expect(page.locator("#bag-items")).toContainText("Subtotal $56.00 USD");
+  await expect(page.locator("#bag-total")).toHaveText("$56.00 USD");
   await page.locator('input[name="size"][value="L"]').check();
   await page
     .getByRole("button", { name: "Add to demo bag", exact: true })
     .click();
-  await expect(page.locator("#bag-count")).toHaveText("2");
+  await expect(page.locator("#bag-count")).toHaveText("3");
+  await expect(page.locator("#bag-items li")).toHaveCount(2);
+  await expect(page.locator("#bag-total")).toHaveText("$84.00 USD");
   await page
     .getByRole("button", { name: "Empty demo bag", exact: true })
     .click();
   await expect(page.locator("#bag-count")).toHaveText("0");
+  await expect(page.locator("#bag-total")).toHaveText("$0.00 USD");
   await page.reload();
   await expect(page.locator("#bag-count")).toHaveText("0");
+  await expect(page.locator("#bag-total")).toHaveText("$0.00 USD");
 });
 
 test("keyboard: the skip link reaches main and the size controls work without a mouse", async ({

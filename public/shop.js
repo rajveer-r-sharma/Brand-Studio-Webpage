@@ -8,12 +8,16 @@
   const bagCount = document.querySelector("#bag-count");
   const bagStatus = document.querySelector("#bag-status");
   const bagItems = document.querySelector("#bag-items");
+  const bagTotal = document.querySelector("#bag-total");
+  const unitPriceCents = 2800;
+  const money = (cents) => `$${(cents / 100).toFixed(2)} USD`;
   const clearBag = document.querySelector("#clear-bag");
   const sizes = ["S", "M", "L", "XL"];
   const bag = [];
 
   const renderBag = () => {
     bagCount.textContent = String(bag.length);
+    bagTotal.textContent = money(bag.length * unitPriceCents);
     clearBag.disabled = bag.length === 0;
     bagItems.replaceChildren();
     const quantities = new Map();
@@ -23,7 +27,7 @@
     for (const [entry, quantity] of quantities) {
       const [size, color] = entry.split("/");
       const item = document.createElement("li");
-      item.textContent = `White T-shirt · Size ${size} · Quantity ${quantity}`;
+      item.textContent = `White T-shirt · Size ${size} · Quantity ${quantity} · ${money(unitPriceCents)} each · Subtotal ${money(quantity * unitPriceCents)}`;
       if (color) item.append(` · Styling idea: ${color} trousers`);
       bagItems.append(item);
     }
@@ -60,7 +64,7 @@
     bag.push(`${selected.value}/${pairing}`);
     renderBag();
     const itemWord = bag.length === 1 ? "item" : "items";
-    bagStatus.textContent = `Added a white T-shirt in size ${selected.value}. Your demo bag has ${bag.length} ${itemWord}.`;
+    bagStatus.textContent = `Added a white T-shirt in size ${selected.value}. Your demo bag has ${bag.length} ${itemWord}. Demo total: ${money(bag.length * unitPriceCents)}.`;
   });
 
   form.addEventListener("change", () => {
