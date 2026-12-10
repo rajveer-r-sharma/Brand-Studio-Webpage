@@ -35,3 +35,9 @@ After the quantity example, Rajveer explained that keeping the displayed total m
 **Review status:** The learner explicitly approved this summary before publication.
 
 Jishnu tested both versions. Canceling deletion kept the order. Confirming deletion removed it after reload, while other orders kept their original references and totals. The learner relayed the results; the assistant did not observe the session. Codex implemented deletion and automated checks. See [the Improve record](docs/tshirt-improve.md#saved-order-deletion-and-retry), [issue #14](https://github.com/rajveer-r-sharma/Brand-Studio-Webpage/issues/14) and [PR #15](https://github.com/rajveer-r-sharma/Brand-Studio-Webpage/pull/15).
+
+## Research peer discussion
+
+**Review status:** The learner approved this summary before publication.
+
+Jishnu identified my audience as high school and college students who want a simple shirt that matches their outfits. He opened ASKET and said its garment measurements show why my demo-size disclaimer is important. He suggested checking whether shoppers can see the disclaimer clearly. This visibility test is suggested, not completed. The learner reported the feedback; the assistant did not observe the discussion. Required Research issues remain outstanding.
