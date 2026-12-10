@@ -1,13 +1,13 @@
 # Research — Class Staple T-shirt
 
-Draft updated December 9, 2026. Source comparison and Rajveer’s personal source observations are recorded; Jishnu’s source and audience feedback is recorded; required research issues remain outstanding. These sources were checked after the initial store was built, so they inform a follow-up review rather than explain the historical origin of its design.
+Draft updated December 9, 2026. Source comparison and Rajveer’s personal source observations are recorded; Jishnu’s source and audience feedback is recorded; the required T-shirt issue count is met; feedback follow-ups remain. These sources were checked after the initial store was built, so they inform a follow-up review rather than explain the historical origin of its design.
 
 ## Project links
 
 - [Repository](https://github.com/rajveer-r-sharma/Brand-Studio-Webpage)
 - [Store A](https://rajveer-r-sharma.github.io/Brand-Studio-Webpage/checkout-a.html) and [Store B](https://rajveer-r-sharma.github.io/Brand-Studio-Webpage/checkout-b.html)
 - [Plan](tshirt-plan.md) and [Build A/B with checks](tshirt-build-ab.md)
-- [Published research site](https://rajveer-r-sharma.github.io/Brand-Studio-Webpage/research.html). Jishnu’s source/audience feedback is recorded below; required research issues remain outstanding.
+- [Published research site](https://rajveer-r-sharma.github.io/Brand-Studio-Webpage/research.html). Jishnu’s source/audience feedback is recorded below; the required T-shirt issue count is met; feedback follow-ups remain.
 
 ## Three original clothing sources
 
@@ -65,12 +65,27 @@ Codex located and compared sources and drafted this record. Rajveer supplied the
 
 I reviewed and approved this feedback summary before publication. Jishnu identified my audience as high school and college students who want a simple shirt that matches their outfits. He opened ASKET and said its garment measurements show why my demo-size disclaimer is important. He suggested checking whether shoppers can see the disclaimer clearly. The follow-up visibility check is recorded below.
 
-The assignment also requires 3–5 useful issues per classmate, per project for the T-shirt and portfolio research round. This remains outstanding; generic self-created tracking issues do not satisfy it. Obtain the classmate's relevant project links and review actual evidence before opening issues. If waiting on a reviewer, contact Professor Williams as required; no contact is claimed.
+The T-shirt issue count is now met: Jishnu opened four issues on my project, and I opened three on his. Issue counts do not establish that every review and retry is complete.
 
-Before submission: complete the required peer issues and submit the direct Research link with a note on remaining gaps.
+| Feedback on my T-shirt                                                                                                            | Current decision and follow-up                                                                                                                                                             |
+| --------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| [#25: preview colors do not match the caption](https://github.com/rajveer-r-sharma/Brand-Studio-Webpage/issues/25)                | Fix implemented and published through [PR #29](https://github.com/rajveer-r-sharma/Brand-Studio-Webpage/pull/29). Jishnu’s visual retry of Navy and Black is pending.                      |
+| [#26: logo is difficult to read in dark settings](https://github.com/rajveer-r-sharma/Brand-Studio-Webpage/issues/26)             | Keep the existing logo design and add a light background inside the image so the navy mark stays readable on a darkened page. Fix prepared; publication and Jishnu’s visual retry pending. |
+| [#27: unexplained Version A/B wording in the product section](https://github.com/rajveer-r-sharma/Brand-Studio-Webpage/issues/27) | Decision and follow-up pending.                                                                                                                                                            |
+| [#28: homepage demo bag lacks prices and totals](https://github.com/rajveer-r-sharma/Brand-Studio-Webpage/issues/28)              | Decision and follow-up pending. This concerns the original homepage bag, separate from the two checkout demos.                                                                             |
+
+My feedback on Jishnu’s T-shirt project:
+
+- [#4: clarify missing garment measurements beside the sizes](https://github.com/JishnuMukh/IS117-brand-studio/issues/4).
+- [#5: explain that a new order replaces the previous saved order](https://github.com/JishnuMukh/IS117-brand-studio/issues/5).
+- [#6: confirm before clearing a saved order](https://github.com/JishnuMukh/IS117-brand-studio/issues/6).
+
+Jishnu reports implementing all three changes and has closed these issues. His comments invite my retry; no completed personal retry is recorded yet. Closed status alone is not evidence that I retested them.
+
+Before submission: record decisions on the remaining feedback, link completed retries or clearly identify pending requests, and submit the direct Research link with a note on remaining gaps. The assignment asks students waiting on a reviewer to contact Professor Williams; no contact or Canvas submission is claimed.
 
 ## Disclaimer visibility follow-up
 
 I reviewed and approved this summary before publication: I asked a classmate who had not been told about the note what the page said about fit. He reported noticing the disclaimer and understanding that the demo provides no real garment measurements. He found it visible enough. This is one classmate’s feedback, not proof that every shopper will notice it.
 
-This result supports keeping the current disclaimer placement for now. No completion time, reviewer name or specific checkout version was supplied, so this record does not claim a test of both versions. Required research issues remain outstanding.
+This result supports keeping the current disclaimer placement for now. No completion time, reviewer name or specific checkout version was supplied, so this record does not claim a test of both versions. The required T-shirt issue count is met; feedback follow-ups remain.

@@ -107,3 +107,9 @@ The learner approved merging PR #2 after reviewing the passing checks and the pu
 The outfit preview now uses a white-shirt image and separate navy/black trouser images with fixed garment colors, instead of a CSS shirt background and trousers that inherit text color. The illustration opts out of automatic dark color conversion. This addresses [Jishnu’s reported image/caption mismatch](https://github.com/rajveer-r-sharma/Brand-Studio-Webpage/issues/25).
 
 Local formatting, lint and 15 rule/server tests passed. Local Chromium launch was blocked. Browser checks on the pull request cover both choices under light/dark preferences, image loading, captions and narrow-screen overflow. These checks do not establish what Jishnu sees with his browser’s dark settings; his visual retry remains pending, and the issue stays open.
+
+## Research feedback follow-up — issue #26
+
+The existing navy logo now contains its own opaque light brand background. Its shapes and type are unchanged. This prevents a dark page background from showing through the logo image. The specified navy/light colors have a calculated contrast ratio of 13.65:1. The assistant inspected the normal storefront header and a temporary comparison at the actual 150px navigation size on light and dark backgrounds. This was a background comparison, not a reproduction of Jishnu’s exact browser darkening setup; his visual retry remains pending. See [issue #26](https://github.com/rajveer-r-sharma/Brand-Studio-Webpage/issues/26).
+
+Formatting, lint and all 15 rule/server tests passed after local network permission was available. The temporary comparison page is excluded from the published site. The Research record now links the actual peer issues and separates posted/fixed/closed status from completed reviewer retries.
