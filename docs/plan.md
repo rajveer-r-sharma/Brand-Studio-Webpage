@@ -80,13 +80,13 @@ Sources: [Next.js static exports](https://nextjs.org/docs/app/guides/static-expo
 
 These are planned acceptance checks, not completed tests.
 
-| Story                                                                                                                                                   | Check                                                                                                                                                                                                                                           |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| As a design hiring manager, I want to understand the target role and see relevant projects so I can decide what to read.                                | At desktop and 375px width, a classmate identifies “UX/UI designer” and both projects within 15 seconds, without coaching.                                                                                                                      |
-| As a hiring manager, I want to find Rajveer's group contribution and open its evidence on my phone so I can distinguish individual work from team work. | From the overview, reach the group story, name Rajveer's Wyzant check and design reasoning, and open the research or linked commit within 45 seconds. Confirm the link is the group repository and text is readable without sideways scrolling. |
-| As a design reviewer, I want to compare the T-shirt alternatives and see why one was chosen so I can assess design judgment.                            | Open both saved explorations, identify the selected modernist approach and its student-focused reason, then reach PR #2 and the code. All links work.                                                                                           |
-| As a recruiter, I want a readable résumé and real professional profiles so I can check relevant experience.                                             | Open an HTML résumé and public-safe PDF, verify the GitHub and LinkedIn URLs against those provided by Rajveer, and confirm all three project repository links exist. Missing items keep this story incomplete.                                 |
-| As a keyboard user, I want to reach every story and evidence link so I can use the portfolio without a mouse.                                           | Starting at the address bar, use Tab, Shift+Tab and Enter through navigation, project links and résumé. Focus stays visible, follows reading order and never gets trapped.                                                                      |
+| Story                                                                                                                                                   | Check                                                                                                                                                                                                                                                                                                             |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| As a design hiring manager, I want to understand the target role and see relevant projects so I can decide what to read.                                | At desktop and 375px width, a classmate identifies “UX/UI designer” and both projects within 15 seconds, without coaching.                                                                                                                                                                                        |
+| As a hiring manager, I want to find Rajveer's group contribution and open its evidence on my phone so I can distinguish individual work from team work. | On a phone, navigate from the overview to the group story, distinguish my contribution from the team’s work, and open the linked research or contribution evidence. Check readable text, no cut-off content and working links. The proposed 45-second target remains unmeasured; see the explicit sequence below. |
+| As a design reviewer, I want to compare the T-shirt alternatives and see why one was chosen so I can assess design judgment.                            | Open both saved explorations, identify the selected modernist approach and its student-focused reason, then reach PR #2 and the code. All links work.                                                                                                                                                             |
+| As a recruiter, I want a readable résumé and real professional profiles so I can check relevant experience.                                             | Open an HTML résumé and public-safe PDF, verify the GitHub and LinkedIn URLs against those provided by Rajveer, and confirm all three project repository links exist. Missing items keep this story incomplete.                                                                                                   |
+| As a keyboard user, I want to reach every story and evidence link so I can use the portfolio without a mouse.                                           | Starting at the address bar, use Tab, Shift+Tab and Enter through navigation, project links and résumé. Focus stays visible, follows reading order and never gets trapped.                                                                                                                                        |
 
 ## Plan both project stories
 
@@ -153,24 +153,23 @@ Link-preview plan: title and description above, plus an original screenshot of a
 
 ## Classmate feedback and revision
 
-A classmate must explain one story and how they would test it. Ask them to read story 2, describe what success looks like, and explain how they would measure the 45-second task. Record their actual words or a labeled paraphrase and identify any confusion.
+I reviewed and approved this first-person summary before publication: Jishnu explained that a hiring manager should be able to identify my individual contribution separately from the team’s work and open supporting evidence on a phone. He suggested navigating to the group project, checking the contribution labels, opening the evidence, and verifying readable content and working links. His explanation supports keeping the story and making that test sequence explicit.
 
-| Evidence                                                           | Status                                                                                                       |
-| ------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------ |
-| Reviewer name and issue URL                                        | [Issue #3](https://github.com/rajveer-r-sharma/Brand-Studio-Webpage/issues/3) opened; reviewer not yet named |
-| Their explanation and proposed test                                | Pending                                                                                                      |
-| Decision: fix, investigate, save for later or decline, with reason | Pending                                                                                                      |
-| Revision commit/PR referencing the issue                           | Pending                                                                                                      |
-| Retry request and reviewer outcome                                 | Pending                                                                                                      |
+Decision: keep story 2 and clarify its acceptance check. The revised sequence below turns his explanation into a repeatable check without adding features. This records a proposed test, not a new completed test or a measured 45-second result.
 
-The assignment asks the team/student to contact Professor Williams while waiting on a reviewer. No contact is claimed. Leave the feedback issue open until the reviewer retries.
+1. Open the portfolio on a phone and navigate to the group project.
+2. Check that my contribution is clearly distinguished from the team’s work.
+3. Open the linked evidence, such as the research record or contribution pull request.
+4. Verify that the text is readable, nothing is cut off, and the links work.
+
+[Feedback and revision tracking: issue #3](https://github.com/rajveer-r-sharma/Brand-Studio-Webpage/issues/3). Ask Jishnu to reread the revised sequence and confirm that it represents his proposed test. That Plan wording retry is pending; the earlier Build/Improve task results are separate evidence.
 
 ## Before submission
 
-- Both layouts are built with Next.js; complete the real classmate comparison.
-- Career research, reviewed résumé draft and repository links are available above. Resolve the missing LinkedIn profile and the planned downloadable PDF (browser printing is available).
+- Both layouts are built with Next.js. The completed comparison and choice of B are recorded in [Build A/B](https://rajveer-r-sharma.github.io/ux-portfolio/build-ab/).
+- Career research, the reviewed résumé and [downloadable PDF](https://rajveer-r-sharma.github.io/ux-portfolio/rajveer-sharma-resume.pdf), repository links and my [LinkedIn profile](https://www.linkedin.com/in/rajveer-sharma-584683455/) are available.
 - Documentary learning explanation completed December 9; the learner reviewed and approved the summary.
-- Obtain classmate feedback, revise the plan and record the retry.
+- Classmate explanation and proposed test are recorded; obtain his confirmation of the revised test wording in issue #3.
 - Check all URLs and publish the reviewed Plan in this existing record.
 - Submit one direct link to Plan. Keep the private career reflection in Canvas.
 
