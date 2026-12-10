@@ -117,3 +117,7 @@ Formatting, lint and all 15 rule/server tests passed after local network permiss
 ## Research feedback follow-up — issue #27
 
 The product section now offers “Try demo checkout” linking to the chosen one-page checkout, instead of asking shoppers to choose between unexplained Version A/B labels. Research retains links to both versions for the assignment comparison. The original homepage demo bag remains a separate interaction. See [issue #27](https://github.com/rajveer-r-sharma/Brand-Studio-Webpage/issues/27). Reviewer retry is pending.
+
+## Research feedback follow-up — issue #28
+
+The homepage demo bag now shows the fictional $28 unit price, each grouped line’s subtotal and the total. Integer-cent calculations keep the total tied to shirt count; optional styling reminders add no charge. The existing browser checks now cover missing-size rejection at $0, one shirt at $28, two same-size shirts grouped at $56, a third shirt in a different size at $84, and empty/reload at $0. This addresses [issue #28](https://github.com/rajveer-r-sharma/Brand-Studio-Webpage/issues/28); reviewer retry remains pending. The temporary homepage bag remains separate from saved checkout orders.

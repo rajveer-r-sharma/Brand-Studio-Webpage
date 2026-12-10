@@ -72,7 +72,7 @@ The T-shirt issue count is now met: Jishnu opened four issues on my project, and
 | [#25: preview colors do not match the caption](https://github.com/rajveer-r-sharma/Brand-Studio-Webpage/issues/25)                | Fix implemented and published through [PR #29](https://github.com/rajveer-r-sharma/Brand-Studio-Webpage/pull/29). Jishnu’s visual retry of Navy and Black is pending.                      |
 | [#26: logo is difficult to read in dark settings](https://github.com/rajveer-r-sharma/Brand-Studio-Webpage/issues/26)             | Keep the existing logo design and add a light background inside the image so the navy mark stays readable on a darkened page. Fix prepared; publication and Jishnu’s visual retry pending. |
 | [#27: unexplained Version A/B wording in the product section](https://github.com/rajveer-r-sharma/Brand-Studio-Webpage/issues/27) | Replace the unexplained comparison with “Try demo checkout,” linking to the chosen one-page checkout. Both comparison links remain on Research. Publication and reviewer retry pending.    |
-| [#28: homepage demo bag lacks prices and totals](https://github.com/rajveer-r-sharma/Brand-Studio-Webpage/issues/28)              | Decision and follow-up pending. This concerns the original homepage bag, separate from the two checkout demos.                                                                             |
+| [#28: homepage demo bag lacks prices and totals](https://github.com/rajveer-r-sharma/Brand-Studio-Webpage/issues/28)              | Add the fictional unit price, line subtotals and total to the original homepage bag. The total updates after adding shirts or emptying the bag. Publication and reviewer retry pending.    |
 
 My feedback on Jishnu’s T-shirt project:
 
