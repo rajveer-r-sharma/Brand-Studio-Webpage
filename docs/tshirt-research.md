@@ -1,13 +1,13 @@
 # Research — Class Staple T-shirt
 
-Draft updated December 9, 2026. Source comparison and Rajveer’s personal source observations are recorded; classmate feedback remains pending. These sources were checked after the initial store was built, so they inform a follow-up review rather than explain the historical origin of its design.
+Draft updated December 9, 2026. Source comparison and Rajveer’s personal source observations are recorded; Jishnu’s source and audience feedback is recorded; required research issues remain outstanding. These sources were checked after the initial store was built, so they inform a follow-up review rather than explain the historical origin of its design.
 
 ## Project links
 
 - [Repository](https://github.com/rajveer-r-sharma/Brand-Studio-Webpage)
 - [Store A](https://rajveer-r-sharma.github.io/Brand-Studio-Webpage/checkout-a.html) and [Store B](https://rajveer-r-sharma.github.io/Brand-Studio-Webpage/checkout-b.html)
 - [Plan](tshirt-plan.md) and [Build A/B with checks](tshirt-build-ab.md)
-- Research-site publication and dedicated source/audience peer feedback: pending. The implementation tracking issue #5 is not a completed research peer review.
+- [Published research site](https://rajveer-r-sharma.github.io/Brand-Studio-Webpage/research.html). Jishnu’s source/audience feedback is recorded below; required research issues remain outstanding.
 
 ## Three original clothing sources
 
@@ -63,8 +63,8 @@ Codex located and compared sources and drafted this record. Rajveer supplied the
 
 ## Peer review and submission gaps
 
-Have a real classmate open an original source, explain the chosen audience back, and question one assumption. Record their actual feedback, decision and reason, link any fix commit, and request a retry before closing their issue. No classmate response is claimed yet. Jishnu is unavailable now and may review later.
+I reviewed and approved this feedback summary before publication. Jishnu identified my audience as high school and college students who want a simple shirt that matches their outfits. He opened ASKET and said its garment measurements show why my demo-size disclaimer is important. He suggested checking whether shoppers can see the disclaimer clearly. This visibility test is suggested, not completed.
 
 The assignment also requires 3–5 useful issues per classmate, per project for the T-shirt and portfolio research round. This remains outstanding; generic self-created tracking issues do not satisfy it. Obtain the classmate's relevant project links and review actual evidence before opening issues. If waiting on a reviewer, contact Professor Williams as required; no contact is claimed.
 
-Before submission: review this draft, publish the research site, add the real peer issue(s), and submit the direct Research link with a note on remaining gaps.
+Before submission: complete the required peer issues and submit the direct Research link with a note on remaining gaps.
