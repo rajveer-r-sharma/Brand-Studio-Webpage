@@ -1,6 +1,6 @@
 # Plan — T-shirt
 
-December 9, 2026. Builds on the Class Staple Brand Studio decisions. Both demo checkouts are published. The classmate story review and corrected test are recorded below; the completed comparison and improvement retries are linked in Build A/B and Improve.
+Builds on the Class Staple Brand Studio decisions. Both demo checkouts are published. The classmate story review and corrected test are recorded below; the completed comparison and improvement retries are linked in Build A/B and Improve.
 
 ## Shopper and promise
 
@@ -35,7 +35,7 @@ Save only reference, creation time, size, quantity, unit price, total, optional 
 
 ## React connection
 
-The documentary captions at 9:06–9:43 discuss describing the interface when information changes. Selected size, quantity and order history are examples of changing information. In React these could be state; the current store implements the same rules in plain JavaScript. See the [portfolio documentary section](plan.md#react-documentary-and-one-site-example) for the source and site explanation. Rajveer completed the accepted alternative on December 9 and explained that updating the total from $28 to $56 when quantity changes from one to two tells shoppers what to expect and prevents confusion. The example was supplied before his explanation. Rajveer confirmed the summary is accurate before publication.
+The documentary captions at 9:06–9:43 discuss describing the interface when information changes. Selected size, quantity and order history are examples of changing information. In React these could be state; the current store implements the same rules in plain JavaScript. See the [portfolio documentary section](plan.md#react-documentary-and-one-site-example) for the source and site explanation. Rajveer completed the accepted alternative and explained that updating the total from $28 to $56 when quantity changes from one to two tells shoppers what to expect and prevents confusion. The example was supplied before his explanation. Rajveer confirmed the summary is accurate before publication.
 
 ## Measure and real review
 
