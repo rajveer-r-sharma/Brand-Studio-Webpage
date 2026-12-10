@@ -101,3 +101,9 @@ In the available browser, pressing Add to demo bag without a size showed the siz
 ## Final keep decision
 
 The learner approved merging PR #2 after reviewing the passing checks and the purpose of merging the feature branch into main. [PR #2](https://github.com/rajveer-r-sharma/Brand-Studio-Webpage/pull/2) was verified merged on 2026-11-16 as ecac7a3fb0f46704afdbf14be5f3da98e9cf9bee. The store was subsequently published; current live versions and reviewer results are linked in the Build A/B and Improve records.
+
+## Research feedback follow-up — issue #25
+
+The outfit preview now uses a white-shirt image and separate navy/black trouser images with fixed garment colors, instead of a CSS shirt background and trousers that inherit text color. The illustration opts out of automatic dark color conversion. This addresses [Jishnu’s reported image/caption mismatch](https://github.com/rajveer-r-sharma/Brand-Studio-Webpage/issues/25).
+
+Local formatting, lint and 15 rule/server tests passed. Local Chromium launch was blocked. Browser checks on the pull request cover both choices under light/dark preferences, image loading, captions and narrow-screen overflow. These checks do not establish what Jishnu sees with his browser’s dark settings; his visual retry remains pending, and the issue stays open.

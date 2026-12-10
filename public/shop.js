@@ -35,7 +35,10 @@
     radio.addEventListener("change", () => {
       pairing = radio.value;
       look.hidden = false;
-      look.dataset.color = pairing;
+      look.querySelector(".outfit-trousers").src =
+        pairing === "Black"
+          ? "assets/trousers-black.svg"
+          : "assets/trousers-navy.svg";
       document.querySelector("#look-caption").textContent =
         `White tee with ${pairing.toLowerCase()} trousers`;
     });
