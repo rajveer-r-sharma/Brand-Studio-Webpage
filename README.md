@@ -2,13 +2,13 @@
 
 [T-shirt Improve](docs/tshirt-improve.md) — confirmation clarity and saved-order deletion published; successful reviewer retries recorded.
 
-[T-shirt Research](https://rajveer-r-sharma.github.io/Brand-Studio-Webpage/research.html) — page prepared on this branch; publication and real peer review pending.
+[T-shirt Research](https://rajveer-r-sharma.github.io/Brand-Studio-Webpage/research.html) — published; source/audience feedback and disclaimer check recorded. Required research issues remain outstanding.
 
-[T-shirt Plan](docs/tshirt-plan.md) · [T-shirt Build A/B](docs/tshirt-build-ab.md) — demo checkout comparison; merged with peer review pending.
+[T-shirt Plan](docs/tshirt-plan.md) · [T-shirt Build A/B](docs/tshirt-build-ab.md) — published comparison and completed Plan review; checkout fixes and retries are recorded.
 
-[Portfolio Build A/B](docs/portfolio-build-ab.md) — both layouts, setup, check results and pending peer review.
+[Portfolio Build A/B](docs/portfolio-build-ab.md) — both layouts, setup, completed peer comparison and choice of B.
 
-[Personal portfolio Plan](docs/plan.md) — UX/UI direction, layout options, user stories and checks. Both portfolio layouts are live; classmate feedback remains pending.
+[Personal portfolio Plan](docs/plan.md) — UX/UI direction, layout options, user stories and checks. Both portfolio layouts are live; Plan feedback, revision and confirmation are complete.
 
 **BRAND-001 is complete and merged.** [Merged pull request #2](https://github.com/rajveer-r-sharma/Brand-Studio-Webpage/pull/2) · [Passing full checks](https://github.com/rajveer-r-sharma/Brand-Studio-Webpage/actions/runs/43897476399). Class Staple is a modernist storefront for students who want simple school outfits. It includes a live style guide, original SVG logo, two annotated hero explorations, free styling advice, and an optional navy/black trouser preview. See [SPEC.md](SPEC.md) and the learner-reviewed [LEARNING.md](LEARNING.md).
 
@@ -70,7 +70,7 @@ You work at your own pace. There is no required class demonstration, quiz, separ
 
 | File                                   | Purpose                                                                                                    |
 | -------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
-| `public/index.html`                    | Working storefront; the first branding feature is still pending                                            |
+| `public/index.html`                    | Published Class Staple storefront; BRAND-001 is complete                                                   |
 | `public/styleguide.html`               | Live identity board using the storefront's shared styles and assets                                        |
 | `public/studio.html`                   | Short studio overview, also [available online](https://kaw393939.github.io/is117-brand-studio/studio.html) |
 | [SPEC.md](SPEC.md)                     | The concise record of your chosen decisions and evidence                                                   |

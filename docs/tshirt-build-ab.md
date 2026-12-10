@@ -32,7 +32,7 @@ The assistant's separate local visual preview timed out. Automated checks are no
 
 ## Peer comparison and Improve
 
-I reported Jishnu’s comparison on December 9, 2026; see the reviewed record below. I confirmed that he completed both versions without coaching. A feedback issue, meaningful fix and same-person retry remain pending. I previously preferred A; his feedback supports my preference.
+I reported Jishnu’s comparison on December 9, 2026; see the reviewed record below. I confirmed that he completed both versions without coaching. Feedback issues, fixes and same-person retries are complete and linked in [Improve](tshirt-improve.md). I previously preferred A; his feedback supports my preference.
 
 ## Learner checks — December 9, 2026
 
@@ -43,7 +43,7 @@ Rajveer reviewed and approved this summary before publication. These are his rep
 - Both versions: at a narrow width, he could reach size, quantity, total, confirmation and Order history without cut-off content or sideways scrolling. Device and exact viewport were not specified.
 - Both versions: he confirmed keyboard checkout worked and focus was visible.
 
-The assistant supplied Rajveer’s personal test steps. Jishnu’s separate comparison is recorded below; the feedback-driven improvement and retry remain pending.
+The assistant supplied Rajveer’s personal test steps. Jishnu’s separate comparison is recorded below; the feedback-driven improvements and retries are recorded in [Improve](tshirt-improve.md).
 
 ## Jishnu’s comparison — reported December 9, 2026
 

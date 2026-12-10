@@ -2,7 +2,7 @@
 
 Personal UX/UI portfolio plan for Rajveer Sharma. Prepared December 6, 2026.
 
-**Status updated December 9, 2026:** Both portfolio layouts are published. Target role, layout A and Next.js are confirmed; the documentary explanation and résumé contribution descriptions are reviewed. Career research is published. LinkedIn, classmate feedback and the resulting revision remain pending. A is the personal preference; the peer comparison is not complete.
+**Current status:** Both portfolio layouts are published. I chose B after the peer comparison. My UX/UI target, Next.js choice, documentary explanation, résumé and PDF, GitHub and LinkedIn profiles are recorded. The Plan peer explanation, revision and confirmation are complete in issue #3. Build A/B and Improve are complete; separate Research issues remain outstanding.
 
 ## Project record and evidence
 
@@ -15,11 +15,11 @@ This personal plan lives in the existing Brand-Studio-Webpage project record. Th
 | T-shirt check evidence                       | [Passing full workflow](https://github.com/rajveer-r-sharma/Brand-Studio-Webpage/actions/runs/43898193908)                                                                   |
 | Group repository and research                | [IS117-group-business](https://github.com/JishnuMukh/IS117-group-business), [research record](https://github.com/JishnuMukh/IS117-group-business/blob/main/docs/research.md) |
 | Real GitHub profile                          | [rajveer-r-sharma](https://github.com/rajveer-r-sharma)                                                                                                                      |
-| Real LinkedIn profile                        | Not created; required profile or an instructor-approved alternative remains unresolved                                                                                       |
+| Real LinkedIn profile                        | [My LinkedIn profile](https://www.linkedin.com/in/rajveer-sharma-584683455/)                                                                                                 |
 | Résumé                                       | [Reviewed project-based draft](https://rajveer-r-sharma.github.io/ux-portfolio/resume/)                                                                                      |
 | Portfolio repository                         | [ux-portfolio](https://github.com/rajveer-r-sharma/ux-portfolio)                                                                                                             |
 | Portfolio prototype/site                     | [Layout A](https://rajveer-r-sharma.github.io/ux-portfolio/) · [Layout B](https://rajveer-r-sharma.github.io/ux-portfolio/b/)                                                |
-| Plan feedback                                | [Review request #3](https://github.com/rajveer-r-sharma/Brand-Studio-Webpage/issues/3); response pending                                                                     |
+| Plan feedback                                | [Review request #3](https://github.com/rajveer-r-sharma/Brand-Studio-Webpage/issues/3); explanation, revision and confirmation complete; issue closed                        |
 
 Keep the career reflection private in Canvas. The public plan needs only the role, relevant research references and project decisions.
 
@@ -57,9 +57,9 @@ Text wireframes:
 
 **B:** Name + UX/UI role → Class Staple image + title beside tutoring image + title → choose a project → story and evidence → résumé + profiles.
 
-**Recommendation for review:** A. Use warm white, dark navy, a readable sans-serif, a clear heading hierarchy and generous spacing. Let screenshots illustrate specific decisions. A short contribution statement beside each project makes the intended UX/UI evidence easier to find.
+**Initial recommendation before the peer comparison:** A. Use warm white, dark navy, a readable sans-serif, a clear heading hierarchy and generous spacing. Let screenshots illustrate specific decisions. A short contribution statement beside each project makes the intended UX/UI evidence easier to find.
 
-**Personal choice, pending peer comparison:** A — case studies first. Rajveer chose it because it immediately addresses the issue and feels more urgent than B. Lead each story with its user problem, then show the contribution and evidence so the reader can quickly understand the purpose. Both published layouts include the overview and both case studies. Their previews are illustrations, not screenshots. Save project filtering and animation for later.
+**Initial planning choice:** A — case studies first. **Current choice after comparison:** B — visual gallery, because showing more information together is more appealing. See the [completed comparison](https://rajveer-r-sharma.github.io/ux-portfolio/build-ab/). Rajveer chose it because it immediately addresses the issue and feels more urgent than B. Lead each story with its user problem, then show the contribution and evidence so the reader can quickly understand the purpose. Both published layouts include the overview and both case studies. Their previews are illustrations, not screenshots. Save project filtering and animation for later.
 
 ## Compare implementation tools
 
@@ -106,7 +106,7 @@ These are planned acceptance checks, not completed tests.
 - **Team contribution:** Jishnu gathered the draft research, checked the three sources and built both booking versions, shared booking logic and automated tests with AI assistance.
 - **Evidence:** research record and actual contribution commits; link review issues with their real current status.
 - **Decision:** browse-first, single-session focus. Price/time visibility and trust benefits remain hypotheses.
-- **Current state and limits:** both booking demos are built. Rajveer completed the Varsity Tutors homepage check and reported keyboard, narrow-layout, reload and missing-time checks in both versions. [Group PR #6](https://github.com/JishnuMukh/IS117-group-business/pull/6) records those contributions. Independent code/demo-data review and feedback follow-ups remain pending; no validated business outcome is claimed.
+- **Current state and limits:** both booking demos are built. Rajveer completed the Varsity Tutors homepage check and reported keyboard, narrow-layout, reload and missing-time checks in both versions. [Group PR #6](https://github.com/JishnuMukh/IS117-group-business/pull/6) records those contributions. The later guided subject-rule review and demo-data notice check are recorded in merged group PR #8. This is not an independent review of the entire codebase. The group’s issue #2 retry and outside-reviewer attribution remain pending; no validated business outcome is claimed.
 
 ## React documentary and one site example
 
