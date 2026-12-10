@@ -113,3 +113,7 @@ Local formatting, lint and 15 rule/server tests passed. Local Chromium launch wa
 The existing navy logo now contains its own opaque light brand background. Its shapes and type are unchanged. This prevents a dark page background from showing through the logo image. The specified navy/light colors have a calculated contrast ratio of 13.65:1. The assistant inspected the normal storefront header and a temporary comparison at the actual 150px navigation size on light and dark backgrounds. This was a background comparison, not a reproduction of Jishnu’s exact browser darkening setup; his visual retry remains pending. See [issue #26](https://github.com/rajveer-r-sharma/Brand-Studio-Webpage/issues/26).
 
 Formatting, lint and all 15 rule/server tests passed after local network permission was available. The temporary comparison page is excluded from the published site. The Research record now links the actual peer issues and separates posted/fixed/closed status from completed reviewer retries.
+
+## Research feedback follow-up — issue #27
+
+The product section now offers “Try demo checkout” linking to the chosen one-page checkout, instead of asking shoppers to choose between unexplained Version A/B labels. Research retains links to both versions for the assignment comparison. The original homepage demo bag remains a separate interaction. See [issue #27](https://github.com/rajveer-r-sharma/Brand-Studio-Webpage/issues/27). Reviewer retry is pending.
