@@ -47,3 +47,9 @@ Jishnu identified my audience as high school and college students who want a sim
 **Review status:** The learner approved this summary before publication.
 
 I asked a classmate who had not been told about the note what the page said about fit. He reported noticing the disclaimer and understanding that the demo provides no real garment measurements. He found it visible enough. This is one classmate’s feedback, not proof that every shopper will notice it. The learner relayed this observation; the assistant did not observe the session. The specific checkout version was not recorded.
+
+## T-shirt Plan story review
+
+**Review status:** The learner explicitly approved the feedback summary before publication.
+
+Jishnu explained the shopper’s need for size, quantity and total information. His initial test checked saved status before placing the order. After the assistant clarified the sequence, the learner confirmed that the corrected test worked, including finding the same reference and total after reload. This was an assisted correction, not evidence of a new uncoached test. See [the Plan](docs/tshirt-plan.md#classmate-story-review-and-plan-revision) and [issue #20](https://github.com/rajveer-r-sharma/Brand-Studio-Webpage/issues/20).
