@@ -162,14 +162,14 @@ Decision: keep story 2 and clarify its acceptance check. The revised sequence be
 3. Open the linked evidence, such as the research record or contribution pull request.
 4. Verify that the text is readable, nothing is cut off, and the links work.
 
-[Feedback and revision tracking: issue #3](https://github.com/rajveer-r-sharma/Brand-Studio-Webpage/issues/3). Ask Jishnu to reread the revised sequence and confirm that it represents his proposed test. That Plan wording retry is pending; the earlier Build/Improve task results are separate evidence.
+[Feedback and revision tracking: issue #3](https://github.com/rajveer-r-sharma/Brand-Studio-Webpage/issues/3). I confirmed that Jishnu reread the revised sequence and said it accurately describes his proposed test. The Plan wording retry is complete and issue #3 is closed. This is not a new completed phone test; the earlier Build/Improve task results are separate evidence.
 
 ## Before submission
 
 - Both layouts are built with Next.js. The completed comparison and choice of B are recorded in [Build A/B](https://rajveer-r-sharma.github.io/ux-portfolio/build-ab/).
 - Career research, the reviewed résumé and [downloadable PDF](https://rajveer-r-sharma.github.io/ux-portfolio/rajveer-sharma-resume.pdf), repository links and my [LinkedIn profile](https://www.linkedin.com/in/rajveer-sharma-584683455/) are available.
 - Documentary learning explanation completed December 9; the learner reviewed and approved the summary.
-- Classmate explanation and proposed test are recorded; obtain his confirmation of the revised test wording in issue #3.
+- Classmate explanation, proposed test, revision and confirmation are recorded in issue #3.
 - Check all URLs and publish the reviewed Plan in this existing record.
 - Submit one direct link to Plan. Keep the private career reflection in Canvas.
 
