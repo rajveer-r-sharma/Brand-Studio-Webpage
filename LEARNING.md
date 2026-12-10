@@ -53,3 +53,9 @@ I asked a classmate who had not been told about the note what the page said abou
 **Review status:** The learner explicitly approved the feedback summary before publication.
 
 Jishnu explained the shopper’s need for size, quantity and total information. His initial test checked saved status before placing the order. After the assistant clarified the sequence, the learner confirmed that the corrected test worked, including finding the same reference and total after reload. This was an assisted correction, not evidence of a new uncoached test. See [the Plan](docs/tshirt-plan.md#classmate-story-review-and-plan-revision) and [issue #20](https://github.com/rajveer-r-sharma/Brand-Studio-Webpage/issues/20).
+
+## Portfolio Plan story review
+
+**Review status:** The learner explicitly approved this summary before publication.
+
+Jishnu explained that a hiring manager needs to distinguish my individual contribution from the team’s work and open evidence on a phone. He proposed navigating to the group project, checking contribution labels, opening evidence, and checking readability and links. This supports keeping the story and clarifying its test sequence. It is a proposed test, not a new completed phone test. See [the Plan](docs/plan.md#classmate-feedback-and-revision) and [issue #3](https://github.com/rajveer-r-sharma/Brand-Studio-Webpage/issues/3).
